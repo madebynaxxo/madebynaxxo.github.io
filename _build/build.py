@@ -16,6 +16,9 @@ T = {
          "creativo":("creativo.html","Creatividad")},
   "back":"Volver a", "verproy":"Ver proyecto", "piezas":"piezas", "pieza":"pieza",
   "galtitle":"Galería", "galsub":"Toca cualquier imagen para verla en grande.",
+  "mantitle":"El manual", "mansub":"Pásalo página a página aquí mismo.",
+  "manopen":"↗ Abrir el manual en PDF",
+  "manmob":"El visor no funciona bien en el móvil: ábrelo a pantalla completa.",
   "home":"Volver al inicio", "locs":"México · Corea del Sur · España",
   "rights":"Todos los derechos reservados", "menu":"Menú",
  },
@@ -29,6 +32,9 @@ T = {
          "creativo":("creative.html","Creativity")},
   "back":"Back to", "verproy":"View project", "piezas":"pieces", "pieza":"piece",
   "galtitle":"Gallery", "galsub":"Tap any image to see it full size.",
+  "mantitle":"The manual", "mansub":"Leaf through it page by page, right here.",
+  "manopen":"↗ Open the manual as a PDF",
+  "manmob":"The viewer struggles on phones: open it full screen instead.",
   "home":"Back to home", "locs":"Mexico · South Korea · Spain",
   "rights":"All rights reserved", "menu":"Menu",
  },
@@ -110,6 +116,27 @@ def project_page(slug, lang):
     else:
         gallery = ""
 
+    man = r.get("manual")
+    if man:
+        href = root + man["src"]
+        manual = f'''
+<div class="band band-manual">
+  <div class="gal-head reveal">
+    <h2 class="gal-title">{t["mantitle"]}</h2>
+    <p class="gal-sub">{t["mansub"]}</p>
+  </div>
+  <div class="pdfbox reveal">
+    <object class="pdfframe" data="{href}#view=FitH" type="application/pdf"
+            aria-label="{esc(man["label"])}">
+      <div class="pdf-fallback"><p>{t["manmob"]}</p></div>
+    </object>
+    <p class="pdf-mob">{t["manmob"]}</p>
+    <a class="btn btn-red pdf-open" href="{href}" target="_blank" rel="noopener">{t["manopen"]}</a>
+  </div>
+</div>'''
+    else:
+        manual = ""
+
     return f"""<!DOCTYPE html>
 <html lang="{t['lang']}">
 <head>
@@ -143,7 +170,7 @@ def project_page(slug, lang):
   </div>
   {hero}
 </section>
-{gallery}
+{gallery}{manual}
 
 {footer(t, secr, secr+sfile, t['back']+' '+slabel)}
 
@@ -161,7 +188,7 @@ def pcard(slug, lang, inside_en):
     href = f'{"../" if inside_en else ""}{t["dir"].split("/")[-1] if inside_en else t["dir"]}/{slug}.html'
     href = f'projects/{slug}.html' if inside_en else f'proyectos/{slug}.html'
     n = 1 + len(r["gallery"])
-    count = f'{n} {t["piezas"] if n != 1 else t["pieza"]}'
+    count = r.get("count") or f'{n} {t["piezas"] if n != 1 else t["pieza"]}'
     pills = "".join(f'<span>{p}</span>' for p in r["pills"][:2]) + f'<span class="pc-n">{count}</span>'
     return f"""      <a class="pcard reveal" href="{href}">
         <div class="pcard-media{' fit' if r['fit'] else ''}">

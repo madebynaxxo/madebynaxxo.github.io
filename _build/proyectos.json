@@ -162,69 +162,12 @@
     "Identidad Sonora",
     "Tarjeta de Transporte"
    ],
-   "links": [
-    {
-     "href": "ollin-manual-identidad.pdf",
-     "label": "↗ Manual en PDF"
-    }
-   ],
+   "links": [],
    "audio": {
-    "src": "images/ollin-aviso-estacion.m4a",
+    "src": "images/ollin-aviso-estacion.mp3",
     "label": "Aviso de estación · identidad sonora"
    },
    "gallery": [
-    {
-     "src": "images/ollin-01-brand-board.jpg",
-     "alt": "OLLIN — Brand board de OLLIN Movimiento"
-    },
-    {
-     "src": "images/ollin-m01-portada.jpg",
-     "alt": "OLLIN — Portada del manual"
-    },
-    {
-     "src": "images/ollin-m02-concepto.jpg",
-     "alt": "OLLIN — Materiales del territorio"
-    },
-    {
-     "src": "images/ollin-m03-arquitectura-marca.jpg",
-     "alt": "OLLIN — Arquitectura de marca: Colibrí y Enlace"
-    },
-    {
-     "src": "images/ollin-m04-logotipo.jpg",
-     "alt": "OLLIN — La letra es el logo"
-    },
-    {
-     "src": "images/ollin-m07-color.jpg",
-     "alt": "OLLIN — Cuatro materiales, cuatro colores"
-    },
-    {
-     "src": "images/ollin-m08-neutralidad.jpg",
-     "alt": "OLLIN — Neutralidad cromática frente a los partidos"
-    },
-    {
-     "src": "images/ollin-m09-tipografia.jpg",
-     "alt": "OLLIN — Archivo, una sola familia"
-    },
-    {
-     "src": "images/ollin-m10-librea-colibri.jpg",
-     "alt": "OLLIN — Librea de Colibrí"
-    },
-    {
-     "src": "images/ollin-m11-librea-enlace.jpg",
-     "alt": "OLLIN — Librea de Enlace"
-    },
-    {
-     "src": "images/ollin-m12-senalizacion.jpg",
-     "alt": "OLLIN — Señalización de estaciones y pantallas"
-    },
-    {
-     "src": "images/ollin-m15-identidad-sonora.jpg",
-     "alt": "OLLIN — Identidad sonora: co-li-brí"
-    },
-    {
-     "src": "images/ollin-m17-fotografia.jpg",
-     "alt": "OLLIN — Estilo fotográfico"
-    },
     {
      "src": "images/ollin-10-enlace-anden.jpg",
      "alt": "OLLIN — Enlace de doble piso en andén"
@@ -274,7 +217,11 @@
      "alt": "OLLIN — Tarjeta personalizada de estudiante"
     }
    ],
-   "teaser": "Identidad ferroviaria nacional cuyo color sale de los materiales del paisaje, no de la bandera."
+   "teaser": "Identidad ferroviaria nacional cuyo color sale de los materiales del paisaje, no de la bandera.",
+   "manual": {
+    "src": "ollin-manual-identidad.pdf",
+    "label": "Manual de identidad de OLLIN, Colibrí y Enlace"
+   }
   },
   "en": {
    "slug": "ollin-sistema-ferroviario",
@@ -294,69 +241,12 @@
     "Sonic Identity",
     "Travel Card"
    ],
-   "links": [
-    {
-     "href": "ollin-manual-identidad.pdf",
-     "label": "↗ Manual as PDF"
-    }
-   ],
+   "links": [],
    "audio": {
-    "src": "images/ollin-aviso-estacion.m4a",
+    "src": "images/ollin-aviso-estacion.mp3",
     "label": "Station announcement · sonic identity"
    },
    "gallery": [
-    {
-     "src": "images/ollin-01-brand-board.jpg",
-     "alt": "OLLIN — OLLIN Movimiento brand board"
-    },
-    {
-     "src": "images/ollin-m01-portada.jpg",
-     "alt": "OLLIN — Manual cover"
-    },
-    {
-     "src": "images/ollin-m02-concepto.jpg",
-     "alt": "OLLIN — Materials of the territory"
-    },
-    {
-     "src": "images/ollin-m03-arquitectura-marca.jpg",
-     "alt": "OLLIN — Brand architecture: Colibrí and Enlace"
-    },
-    {
-     "src": "images/ollin-m04-logotipo.jpg",
-     "alt": "OLLIN — The letterform is the logo"
-    },
-    {
-     "src": "images/ollin-m07-color.jpg",
-     "alt": "OLLIN — Four materials, four colours"
-    },
-    {
-     "src": "images/ollin-m08-neutralidad.jpg",
-     "alt": "OLLIN — Chromatic neutrality against party colours"
-    },
-    {
-     "src": "images/ollin-m09-tipografia.jpg",
-     "alt": "OLLIN — Archivo, a single family"
-    },
-    {
-     "src": "images/ollin-m10-librea-colibri.jpg",
-     "alt": "OLLIN — Colibrí livery"
-    },
-    {
-     "src": "images/ollin-m11-librea-enlace.jpg",
-     "alt": "OLLIN — Enlace livery"
-    },
-    {
-     "src": "images/ollin-m12-senalizacion.jpg",
-     "alt": "OLLIN — Station and screen signage"
-    },
-    {
-     "src": "images/ollin-m15-identidad-sonora.jpg",
-     "alt": "OLLIN — Sonic identity: co-li-brí"
-    },
-    {
-     "src": "images/ollin-m17-fotografia.jpg",
-     "alt": "OLLIN — Photographic style"
-    },
     {
      "src": "images/ollin-10-enlace-anden.jpg",
      "alt": "OLLIN — Double-deck Enlace at the platform"
@@ -406,7 +296,11 @@
      "alt": "OLLIN — Personalised student card"
     }
    ],
-   "teaser": "A national railway identity whose colour comes from the landscape's materials, not the flag."
+   "teaser": "A national railway identity whose colour comes from the landscape's materials, not the flag.",
+   "manual": {
+    "src": "ollin-manual-identidad.pdf",
+    "label": "OLLIN, Colibrí and Enlace brand manual"
+   }
   }
  },
  "veronica-dominguez": {
@@ -414,8 +308,8 @@
    "slug": "veronica-dominguez",
    "section": "identidad",
    "fit": false,
-   "hero": "images/vd-13-concepto.jpg",
-   "heroalt": "Verónica Domínguez — vivienda, arquitectura y experiencia",
+   "hero": "images/vd-00-monograma.jpg",
+   "heroalt": "Monograma VD de Verónica Domínguez",
    "year": "2026",
    "tag": "Identidad + Web",
    "meta": "Freelance — 2026",
@@ -432,102 +326,22 @@
     {
      "href": "https://madebynaxxo.github.io/veronica-dominguez/",
      "label": "↗ Ver el sitio web"
-    },
-    {
-     "href": "veronica-dominguez-manual-identidad.pdf",
-     "label": "↗ Manual en PDF"
     }
    ],
-   "gallery": [
-    {
-     "src": "images/vd-01-portada.jpg",
-     "alt": "Verónica Domínguez — Portada del manual"
-    },
-    {
-     "src": "images/vd-13-concepto.jpg",
-     "alt": "Verónica Domínguez — Vivienda, arquitectura y experiencia"
-    },
-    {
-     "src": "images/vd-15-logotipo.jpg",
-     "alt": "Verónica Domínguez — Logotipo principal"
-    },
-    {
-     "src": "images/vd-16-isotipo.jpg",
-     "alt": "Verónica Domínguez — Isotipo VD"
-    },
-    {
-     "src": "images/vd-17-versiones-logotipo.jpg",
-     "alt": "Verónica Domínguez — Versiones del logotipo"
-    },
-    {
-     "src": "images/vd-18-versiones-isotipo.jpg",
-     "alt": "Verónica Domínguez — Versiones del isotipo"
-    },
-    {
-     "src": "images/vd-20-zona-proteccion.jpg",
-     "alt": "Verónica Domínguez — Zona de protección"
-    },
-    {
-     "src": "images/vd-23-usos-correctos.jpg",
-     "alt": "Verónica Domínguez — Usos correctos"
-    },
-    {
-     "src": "images/vd-26-color-principal.jpg",
-     "alt": "Verónica Domínguez — Colores principales"
-    },
-    {
-     "src": "images/vd-27-color-secundario.jpg",
-     "alt": "Verónica Domínguez — Colores secundarios"
-    },
-    {
-     "src": "images/vd-28-proporciones.jpg",
-     "alt": "Verónica Domínguez — Jerarquía y proporciones de color"
-    },
-    {
-     "src": "images/vd-30-tipografia-principal.jpg",
-     "alt": "Verónica Domínguez — Tipografía principal, Playfair Display"
-    },
-    {
-     "src": "images/vd-31-tipografia-secundaria.jpg",
-     "alt": "Verónica Domínguez — Tipografía secundaria, Hanken Grotesk"
-    },
-    {
-     "src": "images/vd-32-jerarquia-tipografica.jpg",
-     "alt": "Verónica Domínguez — Jerarquía tipográfica"
-    },
-    {
-     "src": "images/vd-35-simbologia.jpg",
-     "alt": "Verónica Domínguez — Simbología: casa, departamento y terreno"
-    },
-    {
-     "src": "images/vd-36-sistema-grafico.jpg",
-     "alt": "Verónica Domínguez — Sistema gráfico sobre fotografía"
-    },
-    {
-     "src": "images/vd-40-fotografia.jpg",
-     "alt": "Verónica Domínguez — Estilo fotográfico de la marca"
-    },
-    {
-     "src": "images/vd-43-instagram.jpg",
-     "alt": "Verónica Domínguez — Feed de Instagram"
-    },
-    {
-     "src": "images/vd-45-tarjeta.jpg",
-     "alt": "Verónica Domínguez — Tarjeta de presentación"
-    },
-    {
-     "src": "images/vd-46-firma-correo.jpg",
-     "alt": "Verónica Domínguez — Firma de correo"
-    }
-   ],
-   "teaser": "Marca inmobiliaria construida sobre una idea: la vivienda como estructura de vida."
+   "gallery": [],
+   "teaser": "Marca inmobiliaria construida sobre una idea: la vivienda como estructura de vida.",
+   "count": "47 páginas",
+   "manual": {
+    "src": "veronica-dominguez-manual-identidad.pdf",
+    "label": "Manual de identidad de Verónica Domínguez"
+   }
   },
   "en": {
    "slug": "veronica-dominguez",
    "section": "identidad",
    "fit": false,
-   "hero": "images/vd-13-concepto.jpg",
-   "heroalt": "Verónica Domínguez — home, architecture and experience",
+   "hero": "images/vd-00-monograma.jpg",
+   "heroalt": "Verónica Domínguez VD monogram",
    "year": "2026",
    "tag": "Identity + Web",
    "meta": "Freelance — 2026",
@@ -544,95 +358,15 @@
     {
      "href": "https://madebynaxxo.github.io/veronica-dominguez/",
      "label": "↗ Visit the website"
-    },
-    {
-     "href": "veronica-dominguez-manual-identidad.pdf",
-     "label": "↗ Manual as PDF"
     }
    ],
-   "gallery": [
-    {
-     "src": "images/vd-01-portada.jpg",
-     "alt": "Verónica Domínguez — Manual cover"
-    },
-    {
-     "src": "images/vd-13-concepto.jpg",
-     "alt": "Verónica Domínguez — Home, architecture and experience"
-    },
-    {
-     "src": "images/vd-15-logotipo.jpg",
-     "alt": "Verónica Domínguez — Primary logotype"
-    },
-    {
-     "src": "images/vd-16-isotipo.jpg",
-     "alt": "Verónica Domínguez — VD monogram"
-    },
-    {
-     "src": "images/vd-17-versiones-logotipo.jpg",
-     "alt": "Verónica Domínguez — Logotype versions"
-    },
-    {
-     "src": "images/vd-18-versiones-isotipo.jpg",
-     "alt": "Verónica Domínguez — Monogram versions"
-    },
-    {
-     "src": "images/vd-20-zona-proteccion.jpg",
-     "alt": "Verónica Domínguez — Clear space"
-    },
-    {
-     "src": "images/vd-23-usos-correctos.jpg",
-     "alt": "Verónica Domínguez — Correct usage"
-    },
-    {
-     "src": "images/vd-26-color-principal.jpg",
-     "alt": "Verónica Domínguez — Primary colours"
-    },
-    {
-     "src": "images/vd-27-color-secundario.jpg",
-     "alt": "Verónica Domínguez — Secondary colours"
-    },
-    {
-     "src": "images/vd-28-proporciones.jpg",
-     "alt": "Verónica Domínguez — Colour hierarchy and proportions"
-    },
-    {
-     "src": "images/vd-30-tipografia-principal.jpg",
-     "alt": "Verónica Domínguez — Primary typeface, Playfair Display"
-    },
-    {
-     "src": "images/vd-31-tipografia-secundaria.jpg",
-     "alt": "Verónica Domínguez — Secondary typeface, Hanken Grotesk"
-    },
-    {
-     "src": "images/vd-32-jerarquia-tipografica.jpg",
-     "alt": "Verónica Domínguez — Type hierarchy"
-    },
-    {
-     "src": "images/vd-35-simbologia.jpg",
-     "alt": "Verónica Domínguez — Pictograms: house, apartment and land"
-    },
-    {
-     "src": "images/vd-36-sistema-grafico.jpg",
-     "alt": "Verónica Domínguez — Graphic system over photography"
-    },
-    {
-     "src": "images/vd-40-fotografia.jpg",
-     "alt": "Verónica Domínguez — Brand photography style"
-    },
-    {
-     "src": "images/vd-43-instagram.jpg",
-     "alt": "Verónica Domínguez — Instagram feed"
-    },
-    {
-     "src": "images/vd-45-tarjeta.jpg",
-     "alt": "Verónica Domínguez — Business card"
-    },
-    {
-     "src": "images/vd-46-firma-correo.jpg",
-     "alt": "Verónica Domínguez — Email signature"
-    }
-   ],
-   "teaser": "Real-estate brand built on a single idea: the home as a structure for living."
+   "gallery": [],
+   "teaser": "Real-estate brand built on a single idea: the home as a structure for living.",
+   "count": "47 pages",
+   "manual": {
+    "src": "veronica-dominguez-manual-identidad.pdf",
+    "label": "Verónica Domínguez brand manual"
+   }
   }
  },
  "kala": {

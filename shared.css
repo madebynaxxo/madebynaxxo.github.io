@@ -659,6 +659,21 @@ a.reel-item:hover::after,a.reel-item:focus-visible::after{transform:scaleX(1);}
   text-transform:uppercase;color:var(--muted);}
 .proj-audio .pa-label i{color:var(--red);margin-right:6px;}
 .proj-audio audio{width:100%;height:36px;}
+
+/* el manual se lee entero dentro de la página, no troceado en imágenes */
+.band-manual{padding-top:0;}
+.pdfbox{display:flex;flex-direction:column;align-items:flex-start;gap:14px;}
+.pdfframe{width:100%;height:min(82vh,860px);border:0;border-radius:var(--r);
+  background:var(--paper2);box-shadow:0 1px 2px rgba(21,20,18,.05),0 14px 36px rgba(21,20,18,.07);}
+.pdf-mob{display:none;font-size:13px;line-height:1.6;color:var(--muted);}
+.pdf-fallback{display:flex;height:100%;align-items:center;justify-content:center;
+  padding:32px;text-align:center;font-size:14px;color:var(--muted);}
+/* iOS y Android solo pintan la primera página dentro de un marco y no dejan
+   pasarlas, así que ahí mandamos a abrirlo a pantalla completa */
+@media(max-width:900px){
+  .pdfframe{display:none;}
+  .pdf-mob{display:block;}
+}
 /* la portada enmarca la pieza entera y se ajusta a su forma: recortarla
    destruiría la composición, y fijar una proporción deja marcos vacíos */
 .proj-cover{
