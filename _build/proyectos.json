@@ -154,14 +154,16 @@
    "tag": "Identidad de Sistema",
    "meta": "Proyecto propio — 2026",
    "title": "OLLIN — Sistema Ferroviario de México",
-   "body": "En México lo público cambia de color con cada gobierno. En Puebla las placas pasaron del azul del morenovallismo al guinda de la administración siguiente: el canje obligatorio costó 655 pesos por coche y el estado calculó recaudar 500 millones. En 2024 Puebla aprobó una Ley de Imagen Institucional que prohíbe usar colores de partido. OLLIN es la respuesta a eso: una red de trenes de pasajeros —empezando por el corredor Ciudad de México–Puebla— cuya identidad no pertenece a nadie que se pueda votar. El nombre significa movimiento en náhuatl y se dice «Olin», sin acento. La empresa firma tres servicios: colibrí. de alta velocidad, cercanías. metropolitano de doble piso y regional. entre ciudades medianas. Cada color sale de un material del territorio y no de una bandera: azul tinta #15294F del cielo del altiplano, rojo tezontle #C2452D de la piedra volcánica, cantera #E8E1D6 y obsidiana #14171C. Guinda, azul rey, tricolor, verde, naranja, turquesa y rosa quedaron descartados uno por uno. El isotipo son dos aspas curvas que forman una O abierta, en Archivo ExtraBold. El caso baja hasta la librea de los tres trenes, el plano de la red, la señalética de andén, los interiores, la tarjeta, el sitio con su prototipo de compra y una firma sonora llamada Umbral. Los renders están generados con IA a partir de prompts propios; horarios, precios y pasajeros son ficticios.",
+   "body": "En México lo público cambia de color con cada gobierno. En Puebla las placas pasaron del azul del morenovallismo al guinda de la administración siguiente: el canje obligatorio costó 655 pesos por coche y el estado calculó recaudar 500 millones. En 2024 Puebla aprobó una Ley de Imagen Institucional que prohíbe usar colores de partido. OLLIN es la respuesta a eso: una red de trenes de pasajeros —empezando por el corredor Ciudad de México–Puebla— cuya identidad no pertenece a nadie que se pueda votar. El nombre significa movimiento en náhuatl y se dice «Olin», sin acento. La empresa firma tres servicios: colibrí. de alta velocidad, cercanías. metropolitano de doble piso y regional. entre ciudades medianas. Cada color sale de un material del territorio y no de una bandera: azul tinta #15294F del cielo del altiplano, rojo tezontle #C2452D de la piedra volcánica, cantera #E8E1D6 y obsidiana #14171C. Guinda, azul rey, tricolor, verde, naranja, turquesa y rosa quedaron descartados uno por uno. El isotipo son dos aspas curvas que forman una O abierta, en Archivo ExtraBold. El caso baja hasta la librea de los tres trenes, el plano de la red, la señalética de andén, los interiores, la tarjeta, el sitio con su prototipo de compra y una firma sonora llamada Umbral. El lanzamiento se cuenta además en un feed de doce publicaciones donde tres forman un tríptico, de modo que la línea de tezontle queda continua a lo largo del perfil. Los renders están generados con IA a partir de prompts propios; horarios, precios y pasajeros son ficticios.",
    "pills": [
     "Manual de Identidad",
     "Arquitectura de Marca",
     "Librea",
     "Señalética",
     "Diseño Web",
-    "Identidad Sonora"
+    "Redes Sociales",
+    "Identidad Sonora",
+    "Adobe InDesign"
    ],
    "links": [],
    "audio": [
@@ -258,6 +260,26 @@
     {
      "src": "images/ollin-21-web-confirmacion.jpg",
      "alt": "OLLIN — Compra: boleto confirmado"
+    },
+    {
+     "src": "images/ollin-22-ig-perfil.jpg",
+     "alt": "OLLIN — Perfil de Instagram con el feed de lanzamiento"
+    },
+    {
+     "src": "images/ollin-23-ig-feed.jpg",
+     "alt": "OLLIN — Las doce publicaciones del feed completas"
+    },
+    {
+     "src": "images/ollin-24-ig-lanzamiento.jpg",
+     "alt": "OLLIN — Publicación de lanzamiento: Ciudad de México a Puebla en 1 h 05"
+    },
+    {
+     "src": "images/ollin-25-ig-materiales.jpg",
+     "alt": "OLLIN — Publicación: cuatro materiales, ningún partido"
+    },
+    {
+     "src": "images/ollin-26-ig-nombre.jpg",
+     "alt": "OLLIN — Publicación de marca: Ollin significa movimiento"
     }
    ],
    "teaser": "Identidad ferroviaria nacional cuyo color sale de los materiales del paisaje, no de la bandera.",
@@ -276,14 +298,16 @@
    "tag": "System Identity",
    "meta": "Personal project — 2026",
    "title": "OLLIN — Mexico's Railway System",
-   "body": "In Mexico, public things change colour with every government. In Puebla the licence plates went from the blue of one administration to the crimson of the next: the compulsory swap cost 655 pesos a car and the state expected to raise 500 million. In 2024 Puebla passed an institutional image law banning party colours. OLLIN answers that: a passenger rail network —starting with the Mexico City–Puebla corridor— whose identity belongs to nobody you can vote for. The name means movement in Nahuatl and is said «oh-leen». The company signs three services: colibrí. for high speed, cercanías. the double-deck metropolitan train and regional. between mid-sized cities. Every colour comes from a material of the territory rather than a flag: ink blue #15294F from the highland sky, tezontle red #C2452D from volcanic stone, cantera #E8E1D6 and obsidian #14171C. Crimson, royal blue, the tricolour, green, orange, turquoise and pink were each ruled out in turn. The symbol is two curved blades forming an open O, set in Archivo ExtraBold. The case runs down to the livery of all three trains, the network map, platform wayfinding, the interiors, the travel card, the website with its booking prototype and a sonic signature called Umbral. The renders are AI-generated from the designer's own prompts; timetables, fares and passengers are fictional.",
+   "body": "In Mexico, public things change colour with every government. In Puebla the licence plates went from the blue of one administration to the crimson of the next: the compulsory swap cost 655 pesos a car and the state expected to raise 500 million. In 2024 Puebla passed an institutional image law banning party colours. OLLIN answers that: a passenger rail network —starting with the Mexico City–Puebla corridor— whose identity belongs to nobody you can vote for. The name means movement in Nahuatl and is said «oh-leen». The company signs three services: colibrí. for high speed, cercanías. the double-deck metropolitan train and regional. between mid-sized cities. Every colour comes from a material of the territory rather than a flag: ink blue #15294F from the highland sky, tezontle red #C2452D from volcanic stone, cantera #E8E1D6 and obsidian #14171C. Crimson, royal blue, the tricolour, green, orange, turquoise and pink were each ruled out in turn. The symbol is two curved blades forming an open O, set in Archivo ExtraBold. The case runs down to the livery of all three trains, the network map, platform wayfinding, the interiors, the travel card, the website with its booking prototype and a sonic signature called Umbral. The launch also runs as a twelve-post feed in which three form a triptych, so the tezontle line stays unbroken down the profile. The renders are AI-generated from the designer's own prompts; timetables, fares and passengers are fictional.",
    "pills": [
     "Brand Guidelines",
     "Brand Architecture",
     "Livery",
     "Wayfinding",
     "Web Design",
-    "Sonic Identity"
+    "Social Media",
+    "Sonic Identity",
+    "Adobe InDesign"
    ],
    "links": [],
    "audio": [
@@ -380,6 +404,26 @@
     {
      "src": "images/ollin-21-web-confirmacion.jpg",
      "alt": "OLLIN — Booking: ticket confirmed"
+    },
+    {
+     "src": "images/ollin-22-ig-perfil.jpg",
+     "alt": "OLLIN — Instagram profile with the launch feed"
+    },
+    {
+     "src": "images/ollin-23-ig-feed.jpg",
+     "alt": "OLLIN — The full twelve-post feed"
+    },
+    {
+     "src": "images/ollin-24-ig-lanzamiento.jpg",
+     "alt": "OLLIN — Launch post: Mexico City to Puebla in 1 h 05"
+    },
+    {
+     "src": "images/ollin-25-ig-materiales.jpg",
+     "alt": "OLLIN — Post: four materials, no party"
+    },
+    {
+     "src": "images/ollin-26-ig-nombre.jpg",
+     "alt": "OLLIN — Brand post: Ollin means movement"
     }
    ],
    "teaser": "A national railway identity whose colour comes from the landscape's materials, not the flag.",
