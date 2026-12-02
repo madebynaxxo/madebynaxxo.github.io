@@ -154,7 +154,7 @@
    "tag": "Identidad de Sistema",
    "meta": "Proyecto propio — 2026",
    "title": "OLLIN — Sistema Ferroviario de México",
-   "body": "Propuesta conceptual e independiente de identidad ferroviaria nacional. OLLIN —movimiento en náhuatl— es la marca madre, sobria y neutral, y debajo viajan dos servicios: Colibrí, directo y de un piso, y Enlace, regional y de doble piso al estilo del RER. La regla que sostiene todo el sistema es que el color sale de los materiales del paisaje y no de la bandera ni de un partido: azul tinta #15294F del cielo del altiplano, rojo tezontle #C2452D de las fachadas volcánicas y cantera #E8E1D6. El manual descarta expresamente guinda, azul rey, naranja y turquesa por su carga política. Una sola tipografía, Archivo, sostiene logotipo, destinos y andenes. El proyecto baja hasta la librea, la señalización, los interiores, la cafetería del vagón central, la tarjeta de transporte y una identidad sonora de tres notas ascendentes con las vocales de co-li-brí.",
+   "body": "Propuesta conceptual e independiente de identidad ferroviaria nacional. OLLIN —se pronuncia «ólin», movimiento en náhuatl— es la empresa, y firma tres servicios: colibrí. de alta velocidad entre grandes ciudades, cercanías. metropolitano de doble piso al estilo del RER, y regional. de un piso para ciudades medianas y pueblos. La empresa va en mayúsculas con el interletrado abierto; los servicios, en minúsculas y con un punto final en rojo tezontle. La regla que sostiene todo el sistema es que el color sale de los materiales del paisaje y no de la bandera ni de un partido: azul tinta #15294F del cielo del altiplano de noche, rojo tezontle #C2452D de la piedra volcánica de las fachadas y cantera #E8E1D6. El manual descarta expresamente guinda, azul rey, naranja, turquesa y rosa mexicano por su carga política. Una sola tipografía, Archivo, sostiene logotipo, destinos y andenes. El proyecto baja hasta la librea de los tres trenes, la señalización de andén —AV, C1 y R—, los interiores, la cafetería del vagón central, la tarjeta de transporte y una identidad sonora de tres notas ascendentes con las vocales de co-li-brí.",
    "pills": [
     "Manual de Identidad",
     "Librea",
@@ -169,7 +169,7 @@
    },
    "gallery": [
     {
-     "src": "images/ollin-10-enlace-anden.jpg",
+     "src": "images/ollin-10-cercanias-anden.jpg",
      "alt": "OLLIN — Enlace de doble piso en andén"
     },
     {
@@ -177,7 +177,7 @@
      "alt": "OLLIN — Colibrí cruzando el campo de agaves"
     },
     {
-     "src": "images/ollin-12-enlace-estacion.jpg",
+     "src": "images/ollin-12-cercanias-estacion.jpg",
      "alt": "OLLIN — Enlace en estación regional"
     },
     {
@@ -233,7 +233,7 @@
    "tag": "System Identity",
    "meta": "Personal project — 2026",
    "title": "OLLIN — Mexico's Railway System",
-   "body": "An independent conceptual proposal for a national railway identity. OLLIN —movement in Nahuatl— is the sober, neutral parent brand, and two services run beneath it: Colibrí, the single-deck direct train, and Enlace, the double-deck regional service built along RER lines. The rule holding the whole system together is that colour comes from the materials of the landscape, not from the flag or from a party: ink blue #15294F for the highland night sky, tezontle red #C2452D for the volcanic stone facades, and cantera #E8E1D6. The manual explicitly rules out crimson, royal blue, orange and turquoise for their political baggage. A single typeface, Archivo, carries the logotype, the destinations and the platform signs. The project runs all the way down to the livery, the signage, the interiors, the café in the centre carriage, the travel card and a sonic identity of three rising notes on the vowels of co-li-brí.",
+   "body": "An independent conceptual proposal for a national railway identity. OLLIN —said «oh-leen», movement in Nahuatl— is the company, and it signs three services: colibrí. running high speed between the big cities, cercanías. the double-deck metropolitan service built along RER lines, and regional. the single-deck train for mid-sized towns and villages. The company is set in capitals with open tracking; the services in lower case, each closed by a full stop in tezontle red. The rule holding the whole system together is that colour comes from the materials of the landscape, not from the flag or from a party: ink blue #15294F for the highland night sky, tezontle red #C2452D for the volcanic stone of the facades, and cantera #E8E1D6. The manual explicitly rules out crimson, royal blue, orange, turquoise and Mexican pink for their political baggage. A single typeface, Archivo, carries the logotype, the destinations and the platform signs. The project runs all the way down to the livery of all three trains, the platform codes —AV, C1 and R—, the interiors, the café in the centre carriage, the travel card and a sonic identity of three rising notes on the vowels of co-li-brí.",
    "pills": [
     "Brand Guidelines",
     "Livery",
@@ -248,7 +248,7 @@
    },
    "gallery": [
     {
-     "src": "images/ollin-10-enlace-anden.jpg",
+     "src": "images/ollin-10-cercanias-anden.jpg",
      "alt": "OLLIN — Double-deck Enlace at the platform"
     },
     {
@@ -256,7 +256,7 @@
      "alt": "OLLIN — Colibrí crossing the agave fields"
     },
     {
-     "src": "images/ollin-12-enlace-estacion.jpg",
+     "src": "images/ollin-12-cercanias-estacion.jpg",
      "alt": "OLLIN — Enlace at a regional station"
     },
     {
