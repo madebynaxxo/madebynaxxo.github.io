@@ -81,6 +81,13 @@ def project_page(slug, lang):
         f' target="_blank" rel="noopener">{l["label"]}</a>' for i, l in enumerate(r["links"]))
     links = f'\n      <div class="proj-links">{links}</div>' if links else ""
 
+    au = r.get("audio")
+    audio = (f'''
+      <div class="proj-audio">
+        <span class="pa-label"><i class="fa-solid fa-volume-high"></i> {esc(au["label"])}</span>
+        <audio controls preload="none" src="{root}{au["src"]}"></audio>
+      </div>''' if au else "")
+
     hero = f'''<div class="proj-cover reveal{" fit" if r["fit"] else ""}">
     <img src="{root}{r["hero"]}" alt="{esc(r["heroalt"] or r["title"])}" />
   </div>'''
@@ -131,7 +138,7 @@ def project_page(slug, lang):
     </div>
     <div class="proj-right reveal d2">
       <p class="proj-body">{r['body']}</p>
-      <div class="proj-pills">{pills}</div>{links}
+      <div class="proj-pills">{pills}</div>{audio}{links}
     </div>
   </div>
   {hero}

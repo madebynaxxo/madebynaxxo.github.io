@@ -651,6 +651,14 @@ a.reel-item:hover::after,a.reel-item:focus-visible::after{transform:scaleX(1);}
 .proj-body a{color:var(--ink);font-weight:700;border-bottom:1px solid currentColor;text-decoration:none;}
 .proj-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:1.1rem;}
 .proj-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.35rem;}
+/* reproductor de la identidad sonora: el audio nativo ya es accesible, solo lo
+   enmarcamos para que no rompa la retícula editorial */
+.proj-audio{margin-top:1.35rem;display:flex;flex-direction:column;gap:8px;
+  background:var(--paper2);border-radius:var(--r-sm);padding:14px 16px;max-width:460px;}
+.proj-audio .pa-label{font-size:10px;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted);}
+.proj-audio .pa-label i{color:var(--red);margin-right:6px;}
+.proj-audio audio{width:100%;height:36px;}
 /* la portada enmarca la pieza entera y se ajusta a su forma: recortarla
    destruiría la composición, y fijar una proporción deja marcos vacíos */
 .proj-cover{

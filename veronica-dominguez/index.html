@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Verónica Domínguez — Bienes Raíces. Acompañamiento cercano y profesional para encontrar tu vivienda ideal.">
+    <title>Verónica Domínguez — Bienes Raíces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --rosa: #f6a9bb;
+            --rosa-suave: #f9d4dd;
+            --azul: #1e1d57;
+            --azul-suave: #2d2c6e;
+            --blanco: #ffffff;
+            --crema: #faf8f5;
+            --gris: #6b6b6b;
+            --gris-claro: #e8e4df;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 300;
+            color: var(--azul);
+            background: var(--blanco);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        /* Navegación */
+        nav {
+            position: fixed;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.8rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid var(--gris-claro);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+            cursor: pointer;
+        }
+
+        .logo-iso {
+            height: 46px;
+            width: 68px;
+            color: var(--azul);
+            flex-shrink: 0;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.3;
+        }
+
+        .logo-nombre {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.4rem;
+            color: var(--azul);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-apellido {
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 200;
+            font-style: normal;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-sub {
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 300;
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gris);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--azul);
+            font-weight: 300;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--rosa);
+            transition: width 0.4s ease;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a.active {
+            color: var(--rosa);
+        }
+
+        .nav-cta {
+            padding: 0.7rem 1.8rem;
+            border: 1px solid var(--azul);
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--azul);
+            color: var(--blanco) !important;
+        }
+
+        .nav-cta::after {
+            display: none !important;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.4rem;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--azul);
+            margin: 5px 0;
+        }
+
+        /* Pages */
+        .page {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* HOME PAGE STYLES */
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding: 8rem 5% 5rem;
+            gap: 4rem;
+            background: var(--blanco);
+        }
+
+        .hero-content {
+            padding-right: 2rem;
+        }
+
+        .hero-label {
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 300;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gris);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .hero-label::before {
+            content: '';
+            width: 40px;
+            height: 1px;
+            background: var(--rosa);
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            line-height: 1.05;
+            color: var(--azul);
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        h1 .italic,
+        h2 .italic {
+            color: var(--rosa);
+        }
+
+        .hero-description {
+            font-size: 1.05rem;
+            color: var(--gris);
+            max-width: 450px;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--azul);
+            color: var(--blanco);
+            text-decoration: none;
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 300;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: all 0.4s;
+            border: 1px solid var(--azul);
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--azul);
+        }
+
+        .btn-link {
+            text-decoration: none;
+            color: var(--azul);
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 300;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            transition: gap 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-link:hover {
+            gap: 1.5rem;
+        }
+
+        .btn-link::after {
+            content: '→';
+            font-size: 1.2rem;
+        }
+
+        .hero-image {
+            position: relative;
+            height: 85vh;
+            overflow: hidden;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.95) contrast(0.95);
+        }
+
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: 20px;
+            bottom: 20px;
+            border: 1px solid var(--rosa-suave);
+            z-index: -1;
+        }
+
+        /* PROPERTIES PAGE */
+        .properties-page {
+            padding-top: 120px;
+        }
+
+        .page-header {
+            padding: 4rem 5%;
+            background: var(--crema);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: var(--azul);
+            margin-bottom: 1rem;
+        }
+
+        .page-header p {
+            color: var(--gris);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .filters {
+            padding: 3rem 5%;
+            background: var(--blanco);
+            border-bottom: 1px solid var(--gris-claro);
+        }
+
+        .filters-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .filter-group label {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gris);
+        }
+
+        .filter-group select,
+        .filter-group input {
+            padding: 0.8rem 1.5rem;
+            border: 1px solid var(--gris-claro);
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-size: 0.9rem;
+            min-width: 200px;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+
+        .filter-group select:focus,
+        .filter-group input:focus {
+            outline: none;
+            border-color: var(--rosa);
+        }
+
+        .properties-container {
+            padding: 5rem 5%;
+        }
+
+        .properties-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .property-card {
+            cursor: pointer;
+            transition: transform 0.5s ease;
+        }
+
+        .property-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .property-image {
+            position: relative;
+            height: 450px;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            background: var(--crema);
+        }
+
+        .property-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+
+        .property-card:hover .property-image img {
+            transform: scale(1.05);
+        }
+
+        .property-tag {
+            position: absolute;
+            top: 1.5rem;
+            left: 1.5rem;
+            background: var(--blanco);
+            color: var(--azul);
+            padding: 0.5rem 1.2rem;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .property-info {
+            padding: 0 0.5rem;
+        }
+
+        .property-location {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gris);
+            margin-bottom: 0.8rem;
+        }
+
+        .property-info h3 {
+            font-size: 1.5rem;
+            color: var(--azul);
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+
+        .property-features {
+            display: flex;
+            gap: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--gris-claro);
+            font-size: 0.85rem;
+            color: var(--gris);
+        }
+
+        .property-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--azul);
+            margin-top: 1rem;
+            font-weight: 400;
+        }
+
+        /* PROPERTY DETAIL PAGE */
+        .property-detail {
+            padding-top: 120px;
+        }
+
+        .property-gallery {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: 400px 400px;
+            gap: 1rem;
+            padding: 0 5%;
+            margin-bottom: 4rem;
+        }
+
+        .gallery-main {
+            grid-row: 1 / -1;
+            overflow: hidden;
+        }
+
+        .gallery-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-thumb {
+            overflow: hidden;
+        }
+
+        .gallery-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .property-detail-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5% 6rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 5rem;
+        }
+
+        .property-detail-info h1 {
+            font-size: 3rem;
+            color: var(--azul);
+            margin-bottom: 1rem;
+        }
+
+        .property-detail-location {
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gris);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .property-detail-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--azul);
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+
+        .property-detail-section {
+            margin-bottom: 3rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid var(--gris-claro);
+        }
+
+        .property-detail-section:last-child {
+            border-bottom: none;
+        }
+
+        .property-detail-section h2 {
+            font-size: 1.8rem;
+            color: var(--azul);
+            margin-bottom: 1.5rem;
+        }
+
+        .property-detail-section p {
+            color: var(--gris);
+            line-height: 1.9;
+            margin-bottom: 1rem;
+        }
+
+        .property-specs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            padding: 2rem;
+            background: var(--crema);
+            margin-bottom: 2rem;
+        }
+
+        .spec-item {
+            text-align: center;
+        }
+
+        .spec-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--azul);
+            font-style: italic;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .spec-label {
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gris);
+        }
+
+        .property-sidebar {
+            position: sticky;
+            top: 140px;
+            height: fit-content;
+        }
+
+        .contact-card {
+            background: var(--crema);
+            padding: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            color: var(--azul);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-card .btn-primary {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card .btn-secondary {
+            width: 100%;
+            text-align: center;
+            display: block;
+            padding: 1rem;
+            background: transparent;
+            color: var(--azul);
+            border: 1px solid var(--azul);
+            text-decoration: none;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .contact-card .btn-secondary:hover {
+            background: var(--azul);
+            color: var(--blanco);
+        }
+
+        /* ABOUT PAGE */
+        .about-page {
+            padding-top: 120px;
+        }
+
+        .about-hero {
+            padding: 6rem 5%;
+            background: var(--crema);
+            text-align: center;
+        }
+
+        .about-hero h1 {
+            font-size: 4rem;
+            color: var(--azul);
+            margin-bottom: 2rem;
+        }
+
+        .about-hero p {
+            font-size: 1.2rem;
+            color: var(--gris);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.9;
+        }
+
+        .about-content {
+            padding: 6rem 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-image {
+            height: 600px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: 20px;
+            bottom: 20px;
+            border: 1px solid var(--rosa);
+            z-index: -1;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: var(--azul);
+            margin-bottom: 2rem;
+        }
+
+        .about-text p {
+            color: var(--gris);
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+
+        .values-grid {
+            padding: 6rem 5%;
+            background: var(--crema);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            color: var(--azul);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--gris);
+            font-size: 1.1rem;
+        }
+
+        .values-grid-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--blanco);
+            transition: transform 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            border: 1px solid var(--rosa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .value-card h3 {
+            font-size: 1.5rem;
+            color: var(--azul);
+            margin-bottom: 1rem;
+        }
+
+        .value-card p {
+            color: var(--gris);
+            line-height: 1.8;
+        }
+
+        /* CONTACT PAGE */
+        .contact-page {
+            padding-top: 120px;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            padding: 6rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info h1 {
+            font-size: 3.5rem;
+            color: var(--azul);
+            margin-bottom: 2rem;
+        }
+
+        .contact-info > p {
+            color: var(--gris);
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            line-height: 1.9;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+
+        .contact-method-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--rosa-suave);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.3rem;
+        }
+
+        .contact-method h3 {
+            font-size: 1.2rem;
+            color: var(--azul);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-method p {
+            color: var(--gris);
+            line-height: 1.7;
+        }
+
+        .contact-form-wrapper {
+            background: var(--crema);
+            padding: 4rem;
+        }
+
+        .contact-form-wrapper h2 {
+            font-size: 2rem;
+            color: var(--azul);
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gris);
+            margin-bottom: 0.8rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem 0;
+            border: none;
+            border-bottom: 1px solid var(--gris-claro);
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-size: 1rem;
+            color: var(--azul);
+            background: transparent;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-bottom-color: var(--rosa);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--azul);
+            color: var(--blanco);
+            border: 1px solid var(--azul);
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 300;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.4s;
+        }
+
+        .btn-submit:hover {
+            background: transparent;
+            color: var(--azul);
+        }
+
+        /* BLOG PAGE */
+        .blog-page {
+            padding-top: 120px;
+        }
+
+        .blog-grid {
+            padding: 5rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .blog-card {
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-image {
+            height: 300px;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            background: var(--crema);
+        }
+
+        .blog-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .blog-card:hover .blog-image img {
+            transform: scale(1.05);
+        }
+
+        .blog-category {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rosa);
+            margin-bottom: 0.8rem;
+            display: block;
+        }
+
+        .blog-card h3 {
+            font-size: 1.5rem;
+            color: var(--azul);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .blog-excerpt {
+            color: var(--gris);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .blog-meta {
+            font-size: 0.85rem;
+            color: var(--gris);
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--azul);
+            color: var(--blanco);
+            padding: 5rem 5% 2rem;
+            margin-top: 6rem;
+        }
+
+        .footer-top {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            padding-bottom: 4rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-logo {
+            width: 250px;
+            height: 111px;
+            color: var(--rosa);
+            display: block;
+            margin: -1rem 0 1rem -1rem;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            opacity: 0.7;
+            max-width: 300px;
+        }
+
+        .footer-column h4 {
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 400;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            color: var(--rosa);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 1rem;
+        }
+
+        .footer-column ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 300;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--rosa);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .social-links a {
+            color: var(--blanco);
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--rosa);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 6rem;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero-image {
+                height: 60vh;
+            }
+
+            .properties-grid,
+            .blog-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .property-detail-content,
+            .about-content,
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .property-gallery {
+                grid-template-columns: 1fr;
+                grid-template-rows: 500px 200px 200px;
+            }
+
+            .gallery-main {
+                grid-row: 1;
+            }
+
+            .values-grid-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .nav-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--blanco);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 2rem 5%;
+                gap: 1.5rem;
+                border-bottom: 1px solid var(--gris-claro);
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .hero h1,
+            .page-header h1,
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .properties-grid,
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .filters-wrapper {
+                flex-direction: column;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .footer-top .footer-logo,
+            .footer-brand p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Definiciones de marca: isotipo (VD) y logotipo completo -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <g id="vd-isotipo" fill="currentColor">
+          <path d="M543.34,538.87c-4.06,12.92-9.32,25.77-15.78,38.54-6.47,12.78-13.97,24.34-22.54,34.71-8.57,10.37-18.11,18.64-28.62,24.79-10.52,6.16-21.94,9.24-34.26,9.24-6.92,0-12.1-3.3-15.55-9.92-3.46-6.61-4.89-17.13-4.28-31.55.9-13.82,3.23-28.32,6.99-43.5,3.76-15.17,8.86-30.72,15.33-46.65,6.46-15.93,14.2-31.85,23.21-47.78,9.02-15.93,19.08-31.55,30.2-46.88l-9.47-4.51-4.51,8.57c-5.41,4.21-11.12,7.14-17.13,8.79-6.01,1.66-11.72,2.48-17.13,2.48-6.92,0-12.62-1.35-17.13-4.06-4.51-2.71-8.79-5.33-12.85-7.89-4.06-2.55-8.94-3.83-14.65-3.83-7.82,0-15.48,3.16-22.99,9.47-7.51,6.31-13.97,18.78-19.38,37.41l-9.92,32.91h8.56l4.51-13.97c2.7-8.71,5.41-14.8,8.11-18.25,2.7-3.45,6.31-5.18,10.82-5.18,4.8,0,9.08,1.58,12.85,4.73,3.75,3.16,8.34,4.73,13.75,4.73,5.11,0,10.07-1.5,14.88-4.51,4.8-3,9.76-6.54,14.88-10.59,5.11-4.06,10.59-7.89,16.45-11.5,5.86-3.61,12.09-6.01,18.71-7.21-21.94,18.64-41.4,37.72-58.37,57.25-16.98,19.54-30.5,38.92-40.57,58.15-10.07,19.23-15.55,37.86-16.45,55.9-.3,9.01,1.27,17.8,4.73,26.37,3.45,8.57,9.54,15.63,18.25,21.19,8.71,5.56,20.88,8.34,36.51,8.34,18.33,0,34.86-3.76,49.58-11.27,14.72-7.51,27.79-17.73,39.22-30.65,11.42-12.92,21.11-27.5,29.07-43.73,2.83-5.77,5.43-11.65,7.83-17.63v-32.18c-.88,3.18-1.84,6.41-2.87,9.68Z"/>
+          <path d="M546.67,420.48c-2.82-1-5.96-1.51-9.42-1.51-6.61,0-12.47,2.18-17.58,6.54-5.11,4.36-7.82,10.89-8.11,19.61-.61,13.52,3.23,25.17,11.49,34.93,6.76,7.99,14.48,14.39,23.15,19.26v-78.83h.46Z"/>
+          <path d="M695.7,452.04c-20.94-21.04-50.52-31.56-88.74-31.56h-60.3c3.67,1.31,6.79,3.48,9.37,6.48h50.58c24.03,0,44.46,4.38,61.28,13.14,16.82,8.76,29.63,21.67,38.45,38.73,8.81,17.06,13.22,37.88,13.22,62.45s-4.35,44.36-13.05,60.74c-8.7,16.38-21.45,28.78-38.28,37.2-16.82,8.42-37.59,12.63-62.3,12.63h-52.86v-109.8c-2.04,6.56-4.33,12.99-6.87,19.32v96.96h60.42c38.9,0,68.71-10.07,89.42-30.2,20.71-20.13,31.07-49.08,31.07-86.85s-10.47-68.19-31.41-89.24Z"/>
+          <path d="M546.21,499.31v29.88c2.6-9.36,4.58-18.3,5.92-26.83-2.03-.93-3.99-1.97-5.92-3.05Z"/>
+          <path d="M553.07,426.96h2.97c-2.59-3.01-5.71-5.18-9.37-6.48h-.46v78.83c1.93,1.09,3.9,2.12,5.92,3.05-1.35,8.53-3.32,17.47-5.92,26.83v32.18c2.53-6.32,4.82-12.76,6.87-19.32v-115.09Z"/>
+        </g>
+        <g id="vd-logotipo" fill="currentColor">
+          <path d="M355.13,449.72c3.08-4.76,4.83-8.49,5.25-11.2.42-2.71-.28-4.67-2.1-5.88-1.82-1.21-4.69-1.87-8.61-1.96l.7-2.8c1.68.09,3.48.16,5.39.21,1.91.05,3.9.09,5.95.14,2.05.05,3.87.07,5.46.07,2.33,0,4.32-.05,5.95-.14,1.63-.09,3.2-.19,4.69-.28l-.7,2.8c-1.49.37-3.03,1-4.62,1.89-1.59.89-3.24,2.22-4.97,3.99-1.73,1.77-3.52,4.15-5.39,7.14l-54.6,84h-3.78l-11.06-88.06c-.37-3.36-1.35-5.67-2.94-6.93-1.59-1.26-3.03-1.94-4.34-2.03l.7-2.8c2.05.09,4.62.19,7.7.28,3.08.09,6.11.14,9.1.14,3.92,0,7.4-.05,10.43-.14,3.03-.09,5.67-.19,7.91-.28l-.7,2.8c-2.99.09-5.37.42-7.14.98-1.77.56-2.99,1.63-3.64,3.22-.65,1.59-.79,4.11-.42,7.56l7.84,67.34-1.82.98,39.76-61.04Z"/>
+          <path d="M368.15,495.64c4.76-1.68,9.12-3.41,13.09-5.18,3.97-1.77,7.21-3.69,9.73-5.74,3.45-2.89,6.18-6.32,8.19-10.29,2.01-3.97,3.01-8.33,3.01-13.09,0-2.43-.19-3.99-.56-4.69-.37-.7-.93-1.05-1.68-1.05-2.24,0-4.64,1.03-7.21,3.08-2.57,2.05-5.11,4.88-7.63,8.47-2.52,3.59-4.83,7.65-6.93,12.18-2.1,4.53-3.78,9.33-5.04,14.42-1.26,5.09-1.89,10.1-1.89,15.05s.91,8.31,2.73,10.36c1.82,2.05,4.22,3.08,7.21,3.08s6.49-.96,10.22-2.87c3.73-1.91,7.42-5.34,11.06-10.29l2.24,1.12c-1.87,3.08-4.29,6.07-7.28,8.96-2.99,2.89-6.37,5.25-10.15,7.07-3.78,1.82-7.86,2.73-12.25,2.73-3.83,0-7.23-.75-10.22-2.24-2.99-1.49-5.3-3.71-6.93-6.65-1.63-2.94-2.45-6.56-2.45-10.85s.77-8.98,2.31-14.07c1.54-5.09,3.73-10.1,6.58-15.05,2.85-4.95,6.23-9.5,10.15-13.65,3.92-4.15,8.31-7.44,13.16-9.87,4.85-2.43,9.99-3.64,15.4-3.64,3.36,0,6.16.82,8.4,2.45,2.24,1.63,3.36,4.08,3.36,7.35,0,3.73-1.05,7.21-3.15,10.43-2.1,3.22-4.92,6.14-8.47,8.75-3.55,2.61-7.4,4.95-11.55,7-4.15,2.05-8.31,3.83-12.46,5.32-4.15,1.49-7.86,2.71-11.13,3.64l.14-2.24Z"/>
+          <path d="M434.65,527h-14.7l16.8-60.2c.84-2.99,1.12-5.09.84-6.3-.28-1.21-1.17-1.82-2.66-1.82-1.87,0-3.59.98-5.18,2.94-1.59,1.96-3.27,5.37-5.04,10.22l-2.1,5.88h-2.66l3.5-10.36c1.4-3.83,3.08-6.77,5.04-8.82,1.96-2.05,4.04-3.5,6.23-4.34,2.19-.84,4.36-1.26,6.51-1.26,2.89,0,4.99.61,6.3,1.82,1.31,1.21,2.1,2.8,2.38,4.76.28,1.96.26,4.08-.07,6.37-.33,2.29-.77,4.5-1.33,6.65l-13.86,54.46ZM470.49,456.3c-2.05,0-4.2.86-6.44,2.59-2.24,1.73-4.53,4.32-6.86,7.77-2.33,3.45-4.69,7.79-7.07,13.02-2.38,5.23-4.76,11.32-7.14,18.27-2.38,6.95-4.74,14.82-7.07,23.59l3.36-18.2c2.99-9.52,5.79-17.5,8.4-23.94,2.61-6.44,5.2-11.6,7.77-15.47,2.57-3.87,5.23-6.67,7.98-8.4,2.75-1.73,5.72-2.59,8.89-2.59,2.99,0,5.3.86,6.93,2.59,1.63,1.73,2.45,3.9,2.45,6.51,0,2.15-.51,4.08-1.54,5.81-1.03,1.73-2.36,3.13-3.99,4.2-1.63,1.07-3.48,1.61-5.53,1.61s-3.55-.54-4.76-1.61c-1.21-1.07-1.82-2.59-1.82-4.55,0-1.77.37-3.36,1.12-4.76.75-1.4,1.73-2.61,2.94-3.64,1.21-1.03,2.57-1.77,4.06-2.24-.19-.19-.42-.33-.7-.42-.28-.09-.61-.14-.98-.14Z"/>
+          <path d="M477.77,506.56c0-4.11.56-8.59,1.68-13.44,1.12-4.85,2.85-9.66,5.18-14.42,2.33-4.76,5.16-9.08,8.47-12.95,3.31-3.87,7.23-6.98,11.76-9.31,4.53-2.33,9.54-3.5,15.05-3.5,6.25,0,11.2,1.84,14.84,5.53,3.64,3.69,5.46,9.31,5.46,16.87,0,4.11-.56,8.59-1.68,13.44-1.12,4.85-2.85,9.66-5.18,14.42-2.33,4.76-5.16,9.08-8.47,12.95-3.31,3.87-7.23,6.98-11.76,9.31-4.53,2.33-9.54,3.5-15.05,3.5-6.25,0-11.2-1.87-14.84-5.6-3.64-3.73-5.46-9.33-5.46-16.8ZM519.07,455.74c-2.71,0-5.37,1.21-7.98,3.64-2.61,2.43-5.06,5.72-7.35,9.87-2.29,4.15-4.32,8.8-6.09,13.93-1.77,5.13-3.15,10.45-4.13,15.96-.98,5.51-1.47,10.73-1.47,15.68,0,3.92.58,6.79,1.75,8.61,1.17,1.82,2.87,2.73,5.11,2.73,2.71,0,5.37-1.21,7.98-3.64,2.61-2.43,5.09-5.69,7.42-9.8,2.33-4.11,4.36-8.7,6.09-13.79,1.73-5.09,3.08-10.38,4.06-15.89.98-5.51,1.47-10.83,1.47-15.96,0-4.11-.56-7.02-1.68-8.75-1.12-1.73-2.85-2.59-5.18-2.59ZM516.41,441.88c3.64-4.67,6.63-8.68,8.96-12.04,2.33-3.36,4.36-6.3,6.09-8.82,1.73-2.52,3.48-4.71,5.25-6.58,1.68-1.87,3.45-2.94,5.32-3.22,1.87-.28,3.5.14,4.9,1.26,1.12,1.21,1.54,2.66,1.26,4.34-.28,1.68-1.4,3.5-3.36,5.46-1.77,1.77-3.92,3.55-6.44,5.32-2.52,1.77-5.46,3.85-8.82,6.23-3.36,2.38-7.28,5.48-11.76,9.31l-1.4-1.26Z"/>
+          <path d="M564.29,527h-14.7l16.8-60.2c.37-1.21.68-2.45.91-3.71.23-1.26.16-2.31-.21-3.15-.37-.84-1.26-1.26-2.66-1.26-1.87,0-3.57.93-5.11,2.8-1.54,1.87-3.2,5.32-4.97,10.36l-2.1,5.88h-2.66l3.5-10.36c2.05-5.69,4.6-9.52,7.63-11.48,3.03-1.96,6.23-2.94,9.59-2.94,2.99,0,5.18.61,6.58,1.82,1.4,1.21,2.26,2.78,2.59,4.69.33,1.91.33,4.01,0,6.3-.33,2.29-.77,4.55-1.33,6.79l-13.86,54.46ZM570.03,499.7c3.36-8.96,6.6-16.45,9.73-22.47,3.13-6.02,6.18-10.8,9.17-14.35,2.99-3.55,6.04-6.09,9.17-7.63,3.13-1.54,6.42-2.31,9.87-2.31,4.48,0,7.58,1.03,9.31,3.08,1.73,2.05,2.52,4.69,2.38,7.91-.14,3.22-.77,6.6-1.89,10.15l-13.58,41.02c-.93,2.52-1.26,4.5-.98,5.95.28,1.45,1.31,2.17,3.08,2.17,1.59,0,3.2-.89,4.83-2.66,1.63-1.77,3.38-5.27,5.25-10.5l2.1-5.74h2.66l-3.5,10.22c-1.31,3.92-2.96,6.91-4.97,8.96-2.01,2.05-4.11,3.48-6.3,4.27-2.19.79-4.32,1.19-6.37,1.19-2.33,0-4.29-.37-5.88-1.12-1.59-.75-2.8-1.77-3.64-3.08-1.12-1.77-1.54-4.04-1.26-6.79.28-2.75,1.03-5.9,2.24-9.45l13.02-39.34c.47-1.4.84-2.94,1.12-4.62.28-1.68.23-3.15-.14-4.41-.37-1.26-1.54-1.89-3.5-1.89s-4.29,1.03-6.72,3.08c-2.43,2.05-4.97,4.97-7.63,8.75-2.66,3.78-5.25,8.24-7.77,13.37-2.52,5.13-4.95,10.71-7.28,16.73-2.33,6.02-4.48,12.39-6.44,19.11l3.92-19.6Z"/>
+          <path d="M649.13,466.8c1.77-5.41,1.17-8.12-1.82-8.12-2.05,0-3.87,1.05-5.46,3.15-1.59,2.1-3.22,5.44-4.9,10.01l-2.24,5.88h-2.66l3.64-10.36c1.4-3.83,3.08-6.77,5.04-8.82,1.96-2.05,4.08-3.5,6.37-4.34,2.29-.84,4.5-1.26,6.65-1.26,3.08,0,5.41.61,7,1.82,1.59,1.21,2.57,2.8,2.94,4.76.37,1.96.37,4.08,0,6.37-.37,2.29-.93,4.5-1.68,6.65l-14.84,42.56c-.93,2.61-1.21,4.62-.84,6.02.37,1.4,1.35,2.1,2.94,2.1,1.68,0,3.31-.91,4.9-2.73,1.59-1.82,3.36-5.3,5.32-10.43l2.24-5.74h2.66l-3.64,10.22c-1.31,3.73-2.94,6.63-4.9,8.68-1.96,2.05-4.04,3.52-6.23,4.41-2.19.89-4.41,1.33-6.65,1.33-4.01,0-6.84-.91-8.47-2.73-1.63-1.82-2.36-4.29-2.17-7.42.19-3.13.93-6.56,2.24-10.29l14.56-41.72ZM653.75,430.12c.37-2.99,1.68-5.41,3.92-7.28,2.24-1.87,4.81-2.8,7.7-2.8,2.71,0,4.83.86,6.37,2.59,1.54,1.73,2.12,3.85,1.75,6.37-.37,2.89-1.7,5.3-3.99,7.21-2.29,1.91-4.88,2.87-7.77,2.87-2.71,0-4.81-.86-6.3-2.59-1.49-1.73-2.05-3.85-1.68-6.37Z"/>
+          <path d="M718.01,455.74c-3.55,0-7.05,1.45-10.5,4.34-3.45,2.89-6.58,6.86-9.38,11.9-2.8,5.04-5.04,10.73-6.72,17.08-1.68,6.35-2.52,12.97-2.52,19.88,0,4.76.93,8.21,2.8,10.36,1.87,2.15,4.29,3.22,7.28,3.22,3.17,0,6.46-.98,9.87-2.94,3.41-1.96,6.84-5.46,10.29-10.5l2.8,1.12c-1.87,3.08-4.25,6.07-7.14,8.96-2.89,2.89-6.18,5.25-9.87,7.07-3.69,1.82-7.68,2.73-11.97,2.73-5.88,0-10.64-1.73-14.28-5.18-3.64-3.45-5.46-8.68-5.46-15.68,0-4.39.65-9.1,1.96-14.14,1.31-5.04,3.2-9.99,5.67-14.84,2.47-4.85,5.53-9.24,9.17-13.16s7.75-7.07,12.32-9.45c4.57-2.38,9.57-3.57,14.98-3.57,4.38,0,8.1,1.12,11.13,3.36,3.03,2.24,4.55,5.27,4.55,9.1,0,1.96-.47,3.92-1.4,5.88-.93,1.96-2.24,3.57-3.92,4.83-1.68,1.26-3.64,1.89-5.88,1.89-2.05,0-3.64-.61-4.76-1.82-1.12-1.21-1.68-2.71-1.68-4.48,0-3.08,1.14-5.72,3.43-7.91,2.29-2.19,4.88-3.62,7.77-4.27-.84-1.12-1.94-2.03-3.29-2.73-1.35-.7-3.1-1.05-5.25-1.05Z"/>
+          <path d="M753.43,523.5c2.05,0,4.34-1.21,6.86-3.64,2.52-2.43,5.09-5.76,7.7-10.01,2.61-4.25,5.04-9.17,7.28-14.77,2.24-5.6,4.11-11.57,5.6-17.92l-2.52,15.26c-3.17,8.87-6.42,15.98-9.73,21.35-3.31,5.37-6.7,9.24-10.15,11.62-3.45,2.38-7,3.57-10.64,3.57-4.67,0-8.17-1.56-10.5-4.69-2.33-3.12-3.5-7.26-3.5-12.39,0-4.67.77-9.66,2.31-14.98,1.54-5.32,3.69-10.59,6.44-15.82,2.75-5.23,5.9-9.94,9.45-14.14,3.55-4.2,7.37-7.58,11.48-10.15,4.11-2.57,8.21-3.85,12.32-3.85,3.17,0,5.62,1.47,7.35,4.41,1.73,2.94,2.12,7.21,1.19,12.81l-1.54.84c.65-4.39.4-7.91-.77-10.57-1.17-2.66-3.06-3.99-5.67-3.99-2.24,0-4.62,1.14-7.14,3.43-2.52,2.29-4.97,5.41-7.35,9.38-2.38,3.97-4.57,8.42-6.58,13.37-2.01,4.95-3.57,10.06-4.69,15.33-1.12,5.27-1.68,10.43-1.68,15.47,0,3.73.4,6.35,1.19,7.84.79,1.49,1.89,2.24,3.29,2.24ZM786.89,454.9c2.8-.09,5.51-.28,8.12-.56,2.61-.28,5.04-.75,7.28-1.4l-17.78,62.02c-.28,1.03-.54,2.17-.77,3.43-.23,1.26-.19,2.36.14,3.29.33.93,1.19,1.4,2.59,1.4,1.68,0,3.36-.91,5.04-2.73,1.68-1.82,3.36-5.3,5.04-10.43l1.96-5.74h2.66l-3.5,10.22c-1.31,3.83-2.89,6.77-4.76,8.82-1.87,2.05-3.85,3.52-5.95,4.41-2.1.89-4.13,1.33-6.09,1.33-4.11,0-7-1.31-8.68-3.92-1.21-2.05-1.61-4.55-1.19-7.49.42-2.94,1.05-6,1.89-9.17l14-53.48Z"/>
+          <path d="M252.18,637v-90.61h23.01c14.47,0,25.67,4.01,33.6,12.03,7.93,8.02,11.9,19.35,11.9,34s-3.92,25.42-11.77,33.08c-7.84,7.67-19.13,11.5-33.86,11.5h-22.88ZM254.78,634.53h20.02c9.36,0,17.23-1.6,23.6-4.81,6.37-3.21,11.2-7.93,14.49-14.17,3.29-6.24,4.94-13.95,4.94-23.14s-1.67-17.29-5-23.79c-3.34-6.5-8.19-11.42-14.56-14.75-6.37-3.34-14.1-5-23.2-5h-20.28v85.67Z"/>
+          <path d="M364.24,637.65c-5.72,0-10.79-1.39-15.21-4.16-4.42-2.77-7.89-6.63-10.4-11.57-2.51-4.94-3.77-10.62-3.77-17.03s1.23-12.07,3.71-16.96c2.47-4.9,5.92-8.73,10.33-11.5,4.42-2.77,9.53-4.16,15.34-4.16s10.92,1.39,15.34,4.16c4.42,2.77,7.87,6.61,10.33,11.5,2.47,4.9,3.71,10.55,3.71,16.96s-1.26,12.09-3.77,17.03c-2.51,4.94-5.96,8.8-10.33,11.57-4.38,2.77-9.47,4.16-15.27,4.16ZM364.24,635.31c5.37,0,10.05-1.3,14.04-3.9,3.99-2.6,7.11-6.17,9.36-10.73,2.25-4.55,3.38-9.81,3.38-15.79s-1.13-11.25-3.38-15.79c-2.25-4.55-5.4-8.1-9.42-10.66-4.03-2.55-8.69-3.83-13.98-3.83s-9.94,1.28-13.98,3.83c-4.03,2.56-7.17,6.11-9.42,10.66-2.25,4.55-3.38,9.82-3.38,15.79s1.12,11.25,3.38,15.79c2.25,4.55,5.4,8.12,9.42,10.73,4.03,2.6,8.69,3.9,13.98,3.9Z"/>
+          <path d="M411.69,637v-64.09h2.6v16.38h-.39c.69-2.86,1.67-5.35,2.93-7.47,1.25-2.12,2.75-3.9,4.48-5.33,1.73-1.43,3.68-2.49,5.85-3.19,2.17-.69,4.46-1.04,6.89-1.04,3.64,0,6.83.67,9.56,2.02,2.73,1.34,4.94,3.44,6.63,6.3s2.84,6.54,3.45,11.05h-1.04c.95-4.25,2.38-7.8,4.29-10.66,1.91-2.86,4.29-5.03,7.15-6.5,2.86-1.47,6.11-2.21,9.75-2.21,5.03,0,8.99,1.17,11.9,3.51,2.9,2.34,5,5.59,6.3,9.75,1.3,4.16,1.95,9.06,1.95,14.69v36.79h-2.73v-36.4c0-5.2-.54-9.75-1.62-13.65-1.08-3.9-2.92-6.93-5.52-9.1-2.6-2.17-6.2-3.25-10.79-3.25-3.38,0-6.54.98-9.49,2.93-2.95,1.95-5.31,4.96-7.08,9.03-1.78,4.08-2.67,9.23-2.67,15.47v34.97h-2.6v-37.96c0-8.41-1.5-14.58-4.49-18.53-2.99-3.94-7.43-5.92-13.32-5.92-3.38,0-6.54,1.02-9.49,3.06-2.95,2.04-5.31,5.26-7.08,9.68-1.78,4.42-2.67,10.18-2.67,17.29v32.37h-2.73Z"/>
+          <path d="M514.52,637v-64.09h2.6v64.09h-2.6ZM514.65,564.46l13.65-18.07h2.86l-14.04,18.07h-2.47Z"/>
+          <path d="M538.31,637v-64.09h2.6v17.42l-.52.13c.95-4.07,2.45-7.45,4.48-10.14,2.04-2.69,4.51-4.7,7.41-6.04,2.9-1.34,6.13-2.02,9.69-2.02,6.67,0,11.9,2.06,15.67,6.17,3.77,4.12,5.65,10.77,5.65,19.96v38.61h-2.6v-37.96c0-8.32-1.58-14.47-4.74-18.46-3.17-3.99-7.82-5.98-13.98-5.98-3.9,0-7.43,1.04-10.6,3.12-3.16,2.08-5.7,5.4-7.6,9.95-1.91,4.55-2.86,10.55-2.86,18v31.33h-2.6Z"/>
+          <path d="M624.76,664.3c-8.84,0-15.79-1.67-20.86-5-5.07-3.34-7.61-8.04-7.61-14.1v-1.37c0-.56.04-1.11.13-1.62l12.61-12.09,1.82.78-11.83,12.09c-.09.34-.13.71-.13,1.1v1.24c0,5.37,2.3,9.51,6.89,12.42,4.59,2.9,10.92,4.35,18.98,4.35,6.24,0,11.42-1.17,15.54-3.51,4.12-2.34,6.17-5.85,6.17-10.53,0-2.77-.76-4.98-2.27-6.63-1.52-1.65-3.58-2.97-6.17-3.96-2.6-1-5.5-1.78-8.71-2.34-3.21-.56-6.5-1.11-9.88-1.62-3.81-.61-7.3-1.41-10.46-2.41-3.16-1-5.68-2.41-7.54-4.22-1.86-1.82-2.79-4.33-2.79-7.54,0-2.77.78-5.14,2.34-7.08,1.56-1.95,3.94-3.66,7.15-5.14l1.3,1.82c-2.86,1.13-4.94,2.54-6.24,4.22-1.3,1.69-1.95,3.66-1.95,5.92,0,2.78.82,4.92,2.47,6.44,1.65,1.52,3.83,2.67,6.56,3.45,2.73.78,5.79,1.47,9.17,2.08,3.55.61,7.08,1.21,10.6,1.82,3.51.61,6.69,1.47,9.55,2.6,2.86,1.13,5.14,2.67,6.83,4.61,1.69,1.95,2.54,4.53,2.54,7.74,0,5.37-2.23,9.47-6.7,12.29-4.46,2.82-10.29,4.22-17.48,4.22ZM622.55,613.6c-4.33,0-8.17-.87-11.5-2.6-3.34-1.73-5.96-4.14-7.87-7.21-1.91-3.08-2.86-6.61-2.86-10.59s.95-7.69,2.86-10.86c1.91-3.16,4.55-5.63,7.93-7.41,3.38-1.78,7.19-2.67,11.44-2.67s8,.89,11.25,2.67c3.25,1.78,5.81,4.25,7.67,7.41,1.86,3.17,2.79,6.83,2.79,10.99s-.93,7.52-2.79,10.59c-1.86,3.08-4.42,5.46-7.67,7.15-3.25,1.69-7,2.53-11.25,2.53ZM622.42,611.26c5.72,0,10.38-1.69,13.98-5.07,3.6-3.38,5.39-7.71,5.39-13,0-5.55-1.8-10.05-5.39-13.52-3.6-3.46-8.21-5.2-13.85-5.2s-10.42,1.75-14.1,5.27c-3.68,3.51-5.52,7.95-5.52,13.32s1.8,9.64,5.4,13.07c3.6,3.42,8.3,5.13,14.1,5.13ZM640.49,582.27l-1.82-1.43,11.31-10.4,1.3,1.82-10.79,10.01Z"/>
+          <path d="M680.79,637.65c-4.33,0-8.1-.91-11.31-2.73-3.21-1.82-5.66-4.66-7.35-8.51-1.69-3.86-2.53-8.82-2.53-14.89v-38.61h2.6v37.96c0,5.55.72,10.12,2.15,13.71,1.43,3.6,3.53,6.29,6.31,8.06,2.77,1.78,6.2,2.67,10.27,2.67,4.33,0,8.08-1.02,11.25-3.05,3.16-2.04,5.59-5.16,7.28-9.36,1.69-4.2,2.54-9.55,2.54-16.05v-33.93h2.6v64.09h-2.6v-17.42h.39c-1.39,6.33-4.01,10.92-7.87,13.78-3.86,2.86-8.43,4.29-13.71,4.29Z"/>
+          <path d="M748,637.65c-4.25,0-8.08-.78-11.5-2.34-3.42-1.56-6.33-3.75-8.71-6.56-2.38-2.82-4.23-6.22-5.53-10.21-1.3-3.99-1.95-8.36-1.95-13.13s.63-9.29,1.88-13.33c1.26-4.03,3.06-7.54,5.4-10.53,2.34-2.99,5.16-5.29,8.45-6.89,3.29-1.6,6.93-2.41,10.92-2.41,4.85,0,8.95.87,12.29,2.6,3.33,1.73,6.02,3.96,8.06,6.69,2.04,2.73,3.51,5.7,4.42,8.91.91,3.21,1.36,6.24,1.36,9.1,0,1.3-.02,2.41-.06,3.32-.04.91-.11,1.58-.19,2.01h-49.92c0,9.62,2.27,17.08,6.82,22.36,4.55,5.29,10.64,7.93,18.27,7.93,4.68,0,8.6-.67,11.77-2.01,3.16-1.34,6.39-3.75,9.69-7.21l2.08,1.82c-2.51,2.52-4.96,4.49-7.34,5.92-2.38,1.43-4.88,2.45-7.48,3.06s-5.5.91-8.71.91ZM770.49,603.46c.09-.78.13-1.56.13-2.34v-2.08c0-2.6-.41-5.33-1.24-8.19-.82-2.86-2.15-5.5-3.96-7.93-1.82-2.42-4.25-4.42-7.28-5.98-3.03-1.56-6.76-2.34-11.18-2.34s-8.65,1.21-12.15,3.64c-3.51,2.43-6.28,5.74-8.32,9.94-2.04,4.21-3.23,9.08-3.57,14.62h48.49l-.91.65Z"/>
+          <path d="M784.27,637v-2.86l47.71-58.63.13-.26h-45.37v-2.34h47.84v3.25l-47.58,58.76-.13-.26h47.06v2.34h-49.66Z"/>
+        </g>
+      </defs>
+    </svg>
+
+    <!-- Navegación -->
+    <nav>
+        <div class="logo" onclick="showPage('home')">
+            <svg class="logo-iso" viewBox="348.9 411.4 382.2 257.3" role="img" aria-label="Isotipo Verónica Domínguez"><use href="#vd-isotipo"/></svg>
+            <div class="logo-text">
+                <span class="logo-nombre">Verónica <span class="logo-apellido">Domínguez</span></span>
+                <span class="logo-sub">Bienes Raíces</span>
+            </div>
+        </div>
+        <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-link active" data-page="home">Inicio</a></li>
+            <li><a href="#" class="nav-link" data-page="properties">Propiedades</a></li>
+            <li><a href="#" class="nav-link" data-page="about">Nosotros</a></li>
+            <li><a href="#" class="nav-link" data-page="blog">Blog</a></li>
+            <li><a href="#" class="nav-link" data-page="contact">Contacto</a></li>
+            <li><a href="#" class="nav-cta nav-link" data-page="contact">Agendar consulta</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-label">Bienes Raíces</div>
+                <h1>
+                    Encuentra el<br>
+                    <span class="italic">hogar</span> que<br>
+                    siempre <span class="italic">soñaste</span>
+                </h1>
+                <p class="hero-description">
+                    Acompañamiento cercano y profesional para encontrar tu vivienda ideal. 
+                    Más que propiedades, creamos experiencias de vida.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="showPage('properties')">Ver propiedades</button>
+                    <button class="btn-primary" onclick="showPage('contact')">Agendar consulta</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200" alt="Casa moderna">
+            </div>
+        </div>
+
+        <!-- Intro -->
+        <section style="padding: 8rem 5%; background: var(--crema); text-align: center;">
+            <div style="font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gris); margin-bottom: 2rem;">Nuestra Esencia</div>
+            <h2 style="font-size: 3rem; color: var(--azul); max-width: 800px; margin: 0 auto 2rem; line-height: 1.2;">
+                Más que un espacio,<br>
+                un <span class="italic">estilo de vida</span>
+            </h2>
+            <p style="max-width: 600px; margin: 0 auto; color: var(--gris); font-size: 1.05rem; line-height: 1.9;">
+                En Verónica Domínguez entendemos que buscar una vivienda es el inicio 
+                de una nueva etapa. Combinamos profesionalismo con un trato cercano.
+            </p>
+        </section>
+
+        <!-- Propiedades Destacadas -->
+        <section style="padding: 8rem 5%; background: var(--blanco);">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--gris-claro);">
+                    <div>
+                        <div style="font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gris); margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem;">
+                            <span style="width: 30px; height: 1px; background: var(--rosa);"></span>
+                            Portafolio
+                        </div>
+                        <h2 style="font-size: 3rem; color: var(--azul);">Propiedades <span class="italic">destacadas</span></h2>
+                    </div>
+                    <button class="btn-link" onclick="showPage('properties')">Ver todas</button>
+                </div>
+                <div class="properties-grid" style="max-width: 100%;">
+                    <div class="property-card" onclick="showPage('property-detail')">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800" alt="Casa moderna">
+                            <span class="property-tag">Venta</span>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-location">Valle de Bravo</div>
+                            <h3>Casa moderna con vista al valle</h3>
+                            <div class="property-features">
+                                <span>4 Recámaras</span>
+                                <span>3.5 Baños</span>
+                                <span>450 m²</span>
+                            </div>
+                            <div class="property-price">$8,500,000 MXN</div>
+                        </div>
+                    </div>
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Departamento">
+                            <span class="property-tag">Renta</span>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-location">Polanco, CDMX</div>
+                            <h3>Departamento de lujo</h3>
+                            <div class="property-features">
+                                <span>3 Recámaras</span>
+                                <span>2 Baños</span>
+                                <span>220 m²</span>
+                            </div>
+                            <div class="property-price">$45,000 MXN/mes</div>
+                        </div>
+                    </div>
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="Terreno">
+                            <span class="property-tag">Venta</span>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-location">San Miguel de Allende</div>
+                            <h3>Terreno residencial premium</h3>
+                            <div class="property-features">
+                                <span>800 m²</span>
+                                <span>Vista al jardín</span>
+                                <span>Servicios</span>
+                            </div>
+                            <div class="property-price">$3,200,000 MXN</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- PROPERTIES PAGE -->
+    <section id="properties" class="page properties-page">
+        <div class="page-header">
+            <h1>Nuestras <span class="italic">Propiedades</span></h1>
+            <p>Descubre nuestra selección de propiedades exclusivas en las mejores ubicaciones</p>
+        </div>
+        
+        <div class="filters">
+            <div class="filters-wrapper">
+                <div class="filter-group">
+                    <label>Tipo de propiedad</label>
+                    <select>
+                        <option>Todas</option>
+                        <option>Casa</option>
+                        <option>Departamento</option>
+                        <option>Terreno</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Operación</label>
+                    <select>
+                        <option>Todas</option>
+                        <option>Venta</option>
+                        <option>Renta</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Ubicación</label>
+                    <select>
+                        <option>Todas</option>
+                        <option>Valle de Bravo</option>
+                        <option>Ciudad de México</option>
+                        <option>San Miguel de Allende</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Rango de precio</label>
+                    <select>
+                        <option>Todos</option>
+                        <option>$1M - $3M</option>
+                        <option>$3M - $6M</option>
+                        <option>$6M+</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="properties-container">
+            <div class="properties-grid">
+                <div class="property-card" onclick="showPage('property-detail')">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800" alt="Casa">
+                        <span class="property-tag">Venta</span>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">Valle de Bravo</div>
+                        <h3>Casa moderna con vista al valle</h3>
+                        <div class="property-features">
+                            <span>4 Recámaras</span>
+                            <span>3.5 Baños</span>
+                            <span>450 m²</span>
+                        </div>
+                        <div class="property-price">$8,500,000 MXN</div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Departamento">
+                        <span class="property-tag">Renta</span>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">Polanco, CDMX</div>
+                        <h3>Departamento de lujo</h3>
+                        <div class="property-features">
+                            <span>3 Recámaras</span>
+                            <span>2 Baños</span>
+                            <span>220 m²</span>
+                        </div>
+                        <div class="property-price">$45,000 MXN/mes</div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="Terreno">
+                        <span class="property-tag">Venta</span>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">San Miguel de Allende</div>
+                        <h3>Terreno residencial premium</h3>
+                        <div class="property-features">
+                            <span>800 m²</span>
+                            <span>Vista al jardín</span>
+                            <span>Servicios</span>
+                        </div>
+                        <div class="property-price">$3,200,000 MXN</div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154515-54c86a9e2a2f?w=800" alt="Casa">
+                        <span class="property-tag">Venta</span>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">Roma Norte, CDMX</div>
+                        <h3>Casa colonial renovada</h3>
+                        <div class="property-features">
+                            <span>3 Recámaras</span>
+                            <span>2.5 Baños</span>
+                            <span>280 m²</span>
+                        </div>
+                        <div class="property-price">$12,000,000 MXN</div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600573472591-ee6c563aaec9?w=800" alt="Departamento">
+                        <span class="property-tag">Renta</span>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">Condesa, CDMX</div>
+                        <h3>Loft moderno con terraza</h3>
+                        <div class="property-features">
+                            <span>1 Recámara</span>
+                            <span>1 Baño</span>
+                            <span>85 m²</span>
+                        </div>
+                        <div class="property-price">$22,000 MXN/mes</div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800" alt="Casa">
+                        <span class="property-tag">Venta</span>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">Tepoztlán, Morelos</div>
+                        <h3>Casa de descanso con alberca</h3>
+                        <div class="property-features">
+                            <span>4 Recámaras</span>
+                            <span>3 Baños</span>
+                            <span>380 m²</span>
+                        </div>
+                        <div class="property-price">$6,800,000 MXN</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROPERTY DETAIL PAGE -->
+    <section id="property-detail" class="page property-detail">
+        <div class="property-gallery">
+            <div class="gallery-main">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200" alt="Casa principal">
+            </div>
+            <div class="gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Interior">
+            </div>
+            <div class="gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600" alt="Vista">
+            </div>
+        </div>
+
+        <div class="property-detail-content">
+            <div class="property-detail-info">
+                <h1>Casa moderna con vista al valle</h1>
+                <div class="property-detail-location">📍 Valle de Bravo, Estado de México</div>
+                <div class="property-detail-price">$8,500,000 MXN</div>
+
+                <div class="property-specs">
+                    <div class="spec-item">
+                        <span class="spec-value">4</span>
+                        <span class="spec-label">Recámaras</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">3.5</span>
+                        <span class="spec-label">Baños</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">450</span>
+                        <span class="spec-label">m²</span>
+                    </div>
+                </div>
+
+                <div class="property-detail-section">
+                    <h2>Descripción</h2>
+                    <p>Hermosa residencia con diseño contemporáneo ubicada en una de las zonas más privilegiadas de Valle de Bravo. Esta propiedad ofrece amplios espacios con vista panorámica al valle y al lago.</p>
+                    <p>La casa cuenta con grandes ventanales que permiten la entrada de luz natural, creando ambientes cálidos y acogedores. Los acabados de primera calidad y la distribución inteligente hacen de esta propiedad una opción ideal para quienes buscan confort y estilo.</p>
+                </div>
+
+                <div class="property-detail-section">
+                    <h2>Características</h2>
+                    <p>• Cocina integral equipada con electrodomésticos de lujo<br>
+                       • Sala y comedor con doble altura<br>
+                       • Terraza con vista panorámica<br>
+                       • Jardín con área de alberca<br>
+                       • Cochera para 3 autos<br>
+                       • Cuarto de servicio<br>
+                       • Sistema de seguridad 24/7</p>
+                </div>
+
+                <div class="property-detail-section">
+                    <h2>Ubicación</h2>
+                    <p>Ubicada en fraccionamiento privado con acceso controlado, a solo 10 minutos del centro de Valle de Bravo y 5 minutos del lago. La zona cuenta con todos los servicios cercanos: supermercados, restaurantes, escuelas y áreas recreativas.</p>
+                </div>
+            </div>
+
+            <div class="property-sidebar">
+                <div class="contact-card">
+                    <h3>¿Te interesa esta propiedad?</h3>
+                    <button class="btn-primary" onclick="showPage('contact')" style="margin-bottom: 1rem;">Agendar visita</button>
+                    <button class="btn-secondary">Solicitar información</button>
+                </div>
+                <div class="contact-card">
+                    <h3>Contacto directo</h3>
+                    <p style="color: var(--gris); margin-bottom: 1rem;">Verónica Domínguez</p>
+                    <p style="color: var(--gris); font-size: 0.9rem; line-height: 1.8;">
+                        📱 +52 (55) 1234 5678<br>
+                        ✉️ hola@veronicadominguez.com
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section id="about" class="page about-page">
+        <div class="about-hero">
+            <h1>Sobre <span class="italic">Nosotros</span></h1>
+            <p>Más de una década acompañando familias en la búsqueda de su hogar ideal, combinando profesionalismo con un trato cercano y personalizado.</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800" alt="Arquitectura">
+            </div>
+            <div class="about-text">
+                <h2>Una experiencia <span class="italic">inmobiliaria</span> diferente</h2>
+                <p>En Verónica Domínguez entendemos que buscar una vivienda es mucho más que una transacción: es el inicio de una nueva etapa de vida. Por eso, combinamos profesionalismo con un trato cercano y personalizado.</p>
+                <p>Nos especializamos en conectar a las personas con espacios que se adaptan a su estilo de vida, considerando no solo la propiedad sino también su entorno, amenidades y el contexto que la rodea.</p>
+                <p>Cada proyecto es una historia única que merecemos contar juntos, con atención al detalle, transparencia y un compromiso genuino con tu bienestar.</p>
+            </div>
+        </div>
+
+        <div class="values-grid">
+            <div class="section-header">
+                <h2>Nuestros <span class="italic">Valores</span></h2>
+                <p>Los principios que guían cada paso de nuestro trabajo</p>
+            </div>
+            <div class="values-grid-wrapper">
+                <div class="value-card">
+                    <div class="value-icon">💚</div>
+                    <h3>Acompañamiento</h3>
+                    <p>Estar presente en cada etapa del proceso, guiando con claridad y cercanía.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Confianza</h3>
+                    <p>Construir relaciones basadas en la transparencia, el compromiso y la seguridad.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h3>Estética</h3>
+                    <p>Cuidar cada detalle visual y espacial como parte de la experiencia de la marca.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">💎</div>
+                    <h3>Honestidad</h3>
+                    <p>Comunicar con claridad, respeto y responsabilidad en todo momento.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h3>Atención al detalle</h3>
+                    <p>Valorar tanto la propiedad como su entorno, entendiendo que cada elemento suma.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🏆</div>
+                    <h3>Excelencia</h3>
+                    <p>Buscar siempre la mejor opción para cada cliente, superando expectativas.</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="padding: 6rem 5%; background: var(--blanco);">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; text-align: center;">
+                <div>
+                    <div style="font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--rosa); font-style: italic; margin-bottom: 1rem;">10+</div>
+                    <div style="font-size: 0.9rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gris);">Años de experiencia</div>
+                </div>
+                <div>
+                    <div style="font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--rosa); font-style: italic; margin-bottom: 1rem;">500+</div>
+                    <div style="font-size: 0.9rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gris);">Propiedades vendidas</div>
+                </div>
+                <div>
+                    <div style="font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--rosa); font-style: italic; margin-bottom: 1rem;">95%</div>
+                    <div style="font-size: 0.9rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gris);">Clientes satisfechos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG PAGE -->
+    <section id="blog" class="page blog-page">
+        <div class="page-header">
+            <h1>Blog & <span class="italic">Consejos</span></h1>
+            <p>Artículos, tips y guías para ayudarte en tu búsqueda de hogar</p>
+        </div>
+
+        <div class="blog-grid">
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600" alt="Blog 1">
+                </div>
+                <span class="blog-category">Consejos</span>
+                <h3>Guía completa para comprar tu primera casa</h3>
+                <p class="blog-excerpt">Todo lo que necesitas saber antes de dar el paso más importante de tu vida financiera.</p>
+                <div class="blog-meta">
+                    <span>5 min de lectura</span>
+                    <span>15 Ene 2026</span>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600585154515-54c86a9e2a2f?w=600" alt="Blog 2">
+                </div>
+                <span class="blog-category">Inversión</span>
+                <h3>¿Rentar o comprar? Ventajas y desventajas</h3>
+                <p class="blog-excerpt">Analizamos ambas opciones para ayudarte a tomar la mejor decisión según tu situación.</p>
+                <div class="blog-meta">
+                    <span>7 min de lectura</span>
+                    <span>10 Ene 2026</span>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600" alt="Blog 3">
+                </div>
+                <span class="blog-category">Diseño</span>
+                <h3>Tendencias de arquitectura 2026</h3>
+                <p class="blog-excerpt">Descubre las últimas tendencias en diseño de interiores y arquitectura residencial.</p>
+                <div class="blog-meta">
+                    <span>6 min de lectura</span>
+                    <span>5 Ene 2026</span>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600573472591-ee6c563aaec9?w=600" alt="Blog 4">
+                </div>
+                <span class="blog-category">Finanzas</span>
+                <h3>Cómo mejorar tu historial crediticio</h3>
+                <p class="blog-excerpt">Consejos prácticos para fortalecer tu perfil y acceder a mejores créditos hipotecarios.</p>
+                <div class="blog-meta">
+                    <span>4 min de lectura</span>
+                    <span>28 Dic 2025</span>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600607687644-8c17b8074515?w=600" alt="Blog 5">
+                </div>
+                <span class="blog-category">Ubicaciones</span>
+                <h3>Las mejores zonas para vivir en CDMX</h3>
+                <p class="blog-excerpt">Recorrido por las colonias más codiciadas de la capital mexicana.</p>
+                <div class="blog-meta">
+                    <span>8 min de lectura</span>
+                    <span>20 Dic 2025</span>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600" alt="Blog 6">
+                </div>
+                <span class="blog-category">Mantenimiento</span>
+                <h3>Cuidados esenciales de tu propiedad</h3>
+                <p class="blog-excerpt">Mantenimiento preventivo para preservar el valor de tu inversión a largo plazo.</p>
+                <div class="blog-meta">
+                    <span>5 min de lectura</span>
+                    <span>15 Dic 2025</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="contact" class="page contact-page">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h1>Contáctanos</h1>
+                <p>Estamos listos para ayudarte a encontrar tu hogar ideal. Déjanos tus datos y nos pondremos en contacto contigo.</p>
+                
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <div class="contact-method-icon">📱</div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+52 (55) 1234 5678<br>Lun-Vie: 9:00 - 19:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-method-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hola@veronicadominguez.com<br>Respondemos en menos de 24h</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-method-icon">📍</div>
+                        <div>
+                            <h3>Oficina</h3>
+                            <p>Av. Presidente Masaryk 123<br>Polanco, CDMX, CP 11560</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <h2>Envíanos un mensaje</h2>
+                <form>
+                    <div class="form-group">
+                        <label>Nombre completo</label>
+                        <input type="text" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono</label>
+                        <input type="tel" placeholder="(55) 1234 5678">
+                    </div>
+                    <div class="form-group">
+                        <label>Estoy interesado en</label>
+                        <select>
+                            <option>Comprar una propiedad</option>
+                            <option>Vender una propiedad</option>
+                            <option>Rentar una propiedad</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensaje</label>
+                        <textarea placeholder="Cuéntanos qué buscas..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar mensaje</button>
+                    <p id="form-ok" style="display: none; margin-top: 1.5rem; color: var(--azul); text-align: center;">Gracias por tu mensaje. Nos pondremos en contacto contigo muy pronto. ✨</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <svg class="footer-logo" viewBox="248.2 407.1 590.4 261.2" role="img" aria-label="Verónica Domínguez — Bienes Raíces"><use href="#vd-logotipo"/></svg>
+                <p>Acompañándote en la búsqueda de tu hogar ideal con profesionalismo, cercanía y atención al detalle.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Propiedades</h4>
+                <ul>
+                    <li><a onclick="showPage('properties')">Casas en venta</a></li>
+                    <li><a onclick="showPage('properties')">Departamentos</a></li>
+                    <li><a onclick="showPage('properties')">Terrenos</a></li>
+                    <li><a onclick="showPage('properties')">Destacadas</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a onclick="showPage('contact')">Compra</a></li>
+                    <li><a onclick="showPage('contact')">Venta</a></li>
+                    <li><a onclick="showPage('contact')">Renta</a></li>
+                    <li><a onclick="showPage('contact')">Asesoría</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a onclick="showPage('about')">Sobre nosotros</a></li>
+                    <li><a onclick="showPage('blog')">Blog</a></li>
+                    <li><a onclick="showPage('contact')">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; 2026 Verónica Domínguez. Todos los derechos reservados.</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation
+        function showPage(pageName) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page
+            const selectedPage = document.getElementById(pageName);
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+                window.scrollTo(0, 0);
+            }
+            
+            // Update nav links
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-page') === pageName) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Add click handlers to nav links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                if (!this.getAttribute('href') || this.getAttribute('href') === '#') {
+                    e.preventDefault();
+                }
+                const page = this.getAttribute('data-page');
+                if (page) {
+                    showPage(page);
+                }
+                closeMenu();
+            });
+        });
+
+        // Mobile menu
+        function toggleMenu() {
+            const links = document.querySelector('.nav-links');
+            const toggle = document.querySelector('.nav-toggle');
+            const open = links.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', open);
+        }
+
+        function closeMenu() {
+            document.querySelector('.nav-links').classList.remove('open');
+            document.querySelector('.nav-toggle').setAttribute('aria-expanded', 'false');
+        }
+
+        // Contact form (no backend yet: show confirmation instead of reloading)
+        document.querySelector('.contact-form-wrapper form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.reset();
+            document.getElementById('form-ok').style.display = 'block';
+        });
+
+        // Favicon generated from the isotipo
+        (function() {
+            const iso = document.getElementById('vd-isotipo');
+            const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="348.9 411.4 382.2 257.3"><g fill="#1e1d57">' + iso.innerHTML + '</g></svg>';
+            const link = document.createElement('link');
+            link.rel = 'icon';
+            link.type = 'image/svg+xml';
+            link.href = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+            document.head.appendChild(link);
+        })();
+    </script>
+</body>
+</html>
