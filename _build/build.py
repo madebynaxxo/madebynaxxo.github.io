@@ -87,12 +87,13 @@ def project_page(slug, lang):
         f' target="_blank" rel="noopener">{l["label"]}</a>' for i, l in enumerate(r["links"]))
     links = f'\n      <div class="proj-links">{links}</div>' if links else ""
 
-    au = r.get("audio")
-    audio = (f'''
+    au = r.get("audio") or []
+    if isinstance(au, dict): au = [au]        # una sola pista sigue valiendo
+    audio = "".join(f'''
       <div class="proj-audio">
-        <span class="pa-label"><i class="fa-solid fa-volume-high"></i> {esc(au["label"])}</span>
-        <audio controls preload="none" src="{root}{au["src"]}"></audio>
-      </div>''' if au else "")
+        <span class="pa-label"><i class="fa-solid fa-volume-high"></i> {esc(a["label"])}</span>
+        <audio controls preload="none" src="{root}{a["src"]}"></audio>
+      </div>''' for a in au)
 
     hero = f'''<div class="proj-cover reveal{" fit" if r["fit"] else ""}">
     <img src="{root}{r["hero"]}" alt="{esc(r["heroalt"] or r["title"])}" />

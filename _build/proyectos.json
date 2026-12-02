@@ -148,73 +148,116 @@
    "slug": "ollin-sistema-ferroviario",
    "section": "identidad",
    "fit": false,
-   "hero": "images/ollin-00-altiplano.jpg",
-   "heroalt": "Tren de OLLIN cruzando el altiplano al atardecer",
+   "hero": "images/ollin-00-colibri-volcanes.jpg",
+   "heroalt": "Tren colibrí. de OLLIN entre los volcanes",
    "year": "2026",
    "tag": "Identidad de Sistema",
    "meta": "Proyecto propio — 2026",
    "title": "OLLIN — Sistema Ferroviario de México",
-   "body": "Propuesta conceptual e independiente de identidad ferroviaria nacional. OLLIN —se pronuncia «ólin», movimiento en náhuatl— es la empresa, y firma tres servicios: colibrí. de alta velocidad entre grandes ciudades, cercanías. metropolitano de doble piso al estilo del RER, y regional. de un piso para ciudades medianas y pueblos. La empresa va en mayúsculas con el interletrado abierto; los servicios, en minúsculas y con un punto final en rojo tezontle. La regla que sostiene todo el sistema es que el color sale de los materiales del paisaje y no de la bandera ni de un partido: azul tinta #15294F del cielo del altiplano de noche, rojo tezontle #C2452D de la piedra volcánica de las fachadas y cantera #E8E1D6. El manual descarta expresamente guinda, azul rey, naranja, turquesa y rosa mexicano por su carga política. Una sola tipografía, Archivo, sostiene logotipo, destinos y andenes. El proyecto baja hasta la librea de los tres trenes, la señalización de andén —AV, C1 y R—, los interiores, la cafetería del vagón central, la tarjeta de transporte y una identidad sonora de tres notas ascendentes con las vocales de co-li-brí.",
+   "body": "En México lo público cambia de color con cada gobierno. En Puebla las placas pasaron del azul del morenovallismo al guinda de la administración siguiente: el canje obligatorio costó 655 pesos por coche y el estado calculó recaudar 500 millones. En 2024 Puebla aprobó una Ley de Imagen Institucional que prohíbe usar colores de partido. OLLIN es la respuesta a eso: una red de trenes de pasajeros —empezando por el corredor Ciudad de México–Puebla— cuya identidad no pertenece a nadie que se pueda votar. El nombre significa movimiento en náhuatl y se dice «Olin», sin acento. La empresa firma tres servicios: colibrí. de alta velocidad, cercanías. metropolitano de doble piso y regional. entre ciudades medianas. Cada color sale de un material del territorio y no de una bandera: azul tinta #15294F del cielo del altiplano, rojo tezontle #C2452D de la piedra volcánica, cantera #E8E1D6 y obsidiana #14171C. Guinda, azul rey, tricolor, verde, naranja, turquesa y rosa quedaron descartados uno por uno. El isotipo son dos aspas curvas que forman una O abierta, en Archivo ExtraBold. El caso baja hasta la librea de los tres trenes, el plano de la red, la señalética de andén, los interiores, la tarjeta, el sitio con su prototipo de compra y una firma sonora llamada Umbral. Los renders están generados con IA a partir de prompts propios; horarios, precios y pasajeros son ficticios.",
    "pills": [
     "Manual de Identidad",
+    "Arquitectura de Marca",
     "Librea",
     "Señalética",
-    "Identidad Sonora",
-    "Tarjeta de Transporte"
+    "Diseño Web",
+    "Identidad Sonora"
    ],
    "links": [],
-   "audio": {
-    "src": "images/ollin-aviso-estacion.mp3",
-    "label": "Aviso de estación · identidad sonora"
-   },
+   "audio": [
+    {
+     "src": "images/ollin-firma-umbral.mp3",
+     "label": "Firma sonora «Umbral» · 8 s"
+    },
+    {
+     "src": "images/ollin-aviso-estacion.mp3",
+     "label": "Aviso de estación · Puebla"
+    }
+   ],
    "gallery": [
     {
-     "src": "images/ollin-10-cercanias-anden.jpg",
-     "alt": "OLLIN — Enlace de doble piso en andén"
+     "src": "images/ollin-01-cercanias-anden.jpg",
+     "alt": "OLLIN — Tren de cercanías de doble piso en el andén"
     },
     {
-     "src": "images/ollin-11-colibri-agaves.jpg",
-     "alt": "OLLIN — Colibrí cruzando el campo de agaves"
+     "src": "images/ollin-02-regional-agave.jpg",
+     "alt": "OLLIN — Tren regional entre agaves y maíz"
     },
     {
-     "src": "images/ollin-12-cercanias-estacion.jpg",
-     "alt": "OLLIN — Enlace en estación regional"
+     "src": "images/ollin-03-poster-volcan.jpg",
+     "alt": "OLLIN — Póster conceptual: línea de luz sobre el volcán"
     },
     {
-     "src": "images/ollin-13-estacion-tablero.jpg",
-     "alt": "OLLIN — Tablero de salidas en cantera"
+     "src": "images/ollin-04-vestibulo-estacion.jpg",
+     "alt": "OLLIN — Vestíbulo de estación con el tablero de salidas"
     },
     {
-     "src": "images/ollin-14-interior.jpg",
-     "alt": "OLLIN — Interior del vagón"
+     "src": "images/ollin-05-tarjeta-frente.jpg",
+     "alt": "OLLIN — Tarjeta OLLIN, frente, en el torniquete"
     },
     {
-     "src": "images/ollin-15-asientos-volcan.jpg",
-     "alt": "OLLIN — Asientos azul tinta con vista al volcán"
+     "src": "images/ollin-06-tarjeta-reverso.jpg",
+     "alt": "OLLIN — Tarjeta OLLIN personalizada, reverso"
     },
     {
-     "src": "images/ollin-16-cafeteria.jpg",
+     "src": "images/ollin-07-asientos-volcan.jpg",
+     "alt": "OLLIN — Asientos azul tinta frente al volcán"
+    },
+    {
+     "src": "images/ollin-08-cabina-pasillo.jpg",
+     "alt": "OLLIN — Pasillo del vagón"
+    },
+    {
+     "src": "images/ollin-09-cafeteria.jpg",
      "alt": "OLLIN — Cafetería del vagón central"
     },
     {
-     "src": "images/ollin-17-cargadores.jpg",
+     "src": "images/ollin-10-carga-y-mesa.jpg",
      "alt": "OLLIN — Placa de carga USB-C y mesa abatible"
     },
     {
-     "src": "images/ollin-18-bano.jpg",
+     "src": "images/ollin-11-bano-accesible.jpg",
      "alt": "OLLIN — Baño accesible a bordo"
     },
     {
-     "src": "images/ollin-19-equipaje.jpg",
+     "src": "images/ollin-12-maletero.jpg",
      "alt": "OLLIN — Portaequipajes"
     },
     {
-     "src": "images/ollin-20-tarjeta-torniquete.jpg",
-     "alt": "OLLIN — Tarjeta OLLIN en el torniquete"
+     "src": "images/ollin-13-plano-red.jpg",
+     "alt": "OLLIN — Plano esquemático de la red"
     },
     {
-     "src": "images/ollin-21-tarjeta-personalizada.jpg",
-     "alt": "OLLIN — Tarjeta personalizada de estudiante"
+     "src": "images/ollin-14-mapa-corredor.jpg",
+     "alt": "OLLIN — El corredor Ciudad de México–Puebla sobre el territorio"
+    },
+    {
+     "src": "images/ollin-15-mapa-red-futura.jpg",
+     "alt": "OLLIN — Red futura conceptual"
+    },
+    {
+     "src": "images/ollin-16-web-inicio.jpg",
+     "alt": "OLLIN — Sitio web: portada"
+    },
+    {
+     "src": "images/ollin-17-web-red.jpg",
+     "alt": "OLLIN — Sitio web: la red y el corredor"
+    },
+    {
+     "src": "images/ollin-18-web-compra-tren.jpg",
+     "alt": "OLLIN — Compra: elige tu tren"
+    },
+    {
+     "src": "images/ollin-19-web-asientos.jpg",
+     "alt": "OLLIN — Compra: plano de asientos"
+    },
+    {
+     "src": "images/ollin-20-web-pago.jpg",
+     "alt": "OLLIN — Compra: pago"
+    },
+    {
+     "src": "images/ollin-21-web-confirmacion.jpg",
+     "alt": "OLLIN — Compra: boleto confirmado"
     }
    ],
    "teaser": "Identidad ferroviaria nacional cuyo color sale de los materiales del paisaje, no de la bandera.",
@@ -227,73 +270,116 @@
    "slug": "ollin-sistema-ferroviario",
    "section": "identidad",
    "fit": false,
-   "hero": "images/ollin-00-altiplano.jpg",
-   "heroalt": "An OLLIN train crossing the Mexican highlands at dusk",
+   "hero": "images/ollin-00-colibri-volcanes.jpg",
+   "heroalt": "OLLIN's colibrí. train between the volcanoes",
    "year": "2026",
    "tag": "System Identity",
    "meta": "Personal project — 2026",
    "title": "OLLIN — Mexico's Railway System",
-   "body": "An independent conceptual proposal for a national railway identity. OLLIN —said «oh-leen», movement in Nahuatl— is the company, and it signs three services: colibrí. running high speed between the big cities, cercanías. the double-deck metropolitan service built along RER lines, and regional. the single-deck train for mid-sized towns and villages. The company is set in capitals with open tracking; the services in lower case, each closed by a full stop in tezontle red. The rule holding the whole system together is that colour comes from the materials of the landscape, not from the flag or from a party: ink blue #15294F for the highland night sky, tezontle red #C2452D for the volcanic stone of the facades, and cantera #E8E1D6. The manual explicitly rules out crimson, royal blue, orange, turquoise and Mexican pink for their political baggage. A single typeface, Archivo, carries the logotype, the destinations and the platform signs. The project runs all the way down to the livery of all three trains, the platform codes —AV, C1 and R—, the interiors, the café in the centre carriage, the travel card and a sonic identity of three rising notes on the vowels of co-li-brí.",
+   "body": "In Mexico, public things change colour with every government. In Puebla the licence plates went from the blue of one administration to the crimson of the next: the compulsory swap cost 655 pesos a car and the state expected to raise 500 million. In 2024 Puebla passed an institutional image law banning party colours. OLLIN answers that: a passenger rail network —starting with the Mexico City–Puebla corridor— whose identity belongs to nobody you can vote for. The name means movement in Nahuatl and is said «oh-leen». The company signs three services: colibrí. for high speed, cercanías. the double-deck metropolitan train and regional. between mid-sized cities. Every colour comes from a material of the territory rather than a flag: ink blue #15294F from the highland sky, tezontle red #C2452D from volcanic stone, cantera #E8E1D6 and obsidian #14171C. Crimson, royal blue, the tricolour, green, orange, turquoise and pink were each ruled out in turn. The symbol is two curved blades forming an open O, set in Archivo ExtraBold. The case runs down to the livery of all three trains, the network map, platform wayfinding, the interiors, the travel card, the website with its booking prototype and a sonic signature called Umbral. The renders are AI-generated from the designer's own prompts; timetables, fares and passengers are fictional.",
    "pills": [
     "Brand Guidelines",
+    "Brand Architecture",
     "Livery",
     "Wayfinding",
-    "Sonic Identity",
-    "Travel Card"
+    "Web Design",
+    "Sonic Identity"
    ],
    "links": [],
-   "audio": {
-    "src": "images/ollin-aviso-estacion.mp3",
-    "label": "Station announcement · sonic identity"
-   },
+   "audio": [
+    {
+     "src": "images/ollin-firma-umbral.mp3",
+     "label": "«Umbral» sonic signature · 8 s"
+    },
+    {
+     "src": "images/ollin-aviso-estacion.mp3",
+     "label": "Station announcement · Puebla"
+    }
+   ],
    "gallery": [
     {
-     "src": "images/ollin-10-cercanias-anden.jpg",
-     "alt": "OLLIN — Double-deck Enlace at the platform"
+     "src": "images/ollin-01-cercanias-anden.jpg",
+     "alt": "OLLIN — Double-deck cercanías train at the platform"
     },
     {
-     "src": "images/ollin-11-colibri-agaves.jpg",
-     "alt": "OLLIN — Colibrí crossing the agave fields"
+     "src": "images/ollin-02-regional-agave.jpg",
+     "alt": "OLLIN — Regional train among agave and maize"
     },
     {
-     "src": "images/ollin-12-cercanias-estacion.jpg",
-     "alt": "OLLIN — Enlace at a regional station"
+     "src": "images/ollin-03-poster-volcan.jpg",
+     "alt": "OLLIN — Concept poster: a line of light across the volcano"
     },
     {
-     "src": "images/ollin-13-estacion-tablero.jpg",
-     "alt": "OLLIN — Departure board in cantera stone"
+     "src": "images/ollin-04-vestibulo-estacion.jpg",
+     "alt": "OLLIN — Station concourse with the departure board"
     },
     {
-     "src": "images/ollin-14-interior.jpg",
-     "alt": "OLLIN — Carriage interior"
+     "src": "images/ollin-05-tarjeta-frente.jpg",
+     "alt": "OLLIN — OLLIN card, front, at the gate"
     },
     {
-     "src": "images/ollin-15-asientos-volcan.jpg",
+     "src": "images/ollin-06-tarjeta-reverso.jpg",
+     "alt": "OLLIN — Personalised OLLIN card, back"
+    },
+    {
+     "src": "images/ollin-07-asientos-volcan.jpg",
      "alt": "OLLIN — Ink-blue seats facing the volcano"
     },
     {
-     "src": "images/ollin-16-cafeteria.jpg",
+     "src": "images/ollin-08-cabina-pasillo.jpg",
+     "alt": "OLLIN — Carriage aisle"
+    },
+    {
+     "src": "images/ollin-09-cafeteria.jpg",
      "alt": "OLLIN — Café in the centre carriage"
     },
     {
-     "src": "images/ollin-17-cargadores.jpg",
+     "src": "images/ollin-10-carga-y-mesa.jpg",
      "alt": "OLLIN — USB-C charging plate and folding table"
     },
     {
-     "src": "images/ollin-18-bano.jpg",
+     "src": "images/ollin-11-bano-accesible.jpg",
      "alt": "OLLIN — Accessible on-board washroom"
     },
     {
-     "src": "images/ollin-19-equipaje.jpg",
+     "src": "images/ollin-12-maletero.jpg",
      "alt": "OLLIN — Luggage rack"
     },
     {
-     "src": "images/ollin-20-tarjeta-torniquete.jpg",
-     "alt": "OLLIN — OLLIN card at the gate"
+     "src": "images/ollin-13-plano-red.jpg",
+     "alt": "OLLIN — Schematic network map"
     },
     {
-     "src": "images/ollin-21-tarjeta-personalizada.jpg",
-     "alt": "OLLIN — Personalised student card"
+     "src": "images/ollin-14-mapa-corredor.jpg",
+     "alt": "OLLIN — The Mexico City–Puebla corridor over the territory"
+    },
+    {
+     "src": "images/ollin-15-mapa-red-futura.jpg",
+     "alt": "OLLIN — Conceptual future network"
+    },
+    {
+     "src": "images/ollin-16-web-inicio.jpg",
+     "alt": "OLLIN — Website: home"
+    },
+    {
+     "src": "images/ollin-17-web-red.jpg",
+     "alt": "OLLIN — Website: the network and the corridor"
+    },
+    {
+     "src": "images/ollin-18-web-compra-tren.jpg",
+     "alt": "OLLIN — Booking: choose your train"
+    },
+    {
+     "src": "images/ollin-19-web-asientos.jpg",
+     "alt": "OLLIN — Booking: seat map"
+    },
+    {
+     "src": "images/ollin-20-web-pago.jpg",
+     "alt": "OLLIN — Booking: payment"
+    },
+    {
+     "src": "images/ollin-21-web-confirmacion.jpg",
+     "alt": "OLLIN — Booking: ticket confirmed"
     }
    ],
    "teaser": "A national railway identity whose colour comes from the landscape's materials, not the flag.",
